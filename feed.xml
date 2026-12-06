@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sarkarsrijon.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sarkarsrijon.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-06T06:09:12+00:00</updated><id>https://sarkarsrijon.github.io/feed.xml</id><title type="html">blank</title><subtitle>A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sarkarsrijon.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sarkarsrijon.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-06T06:09:38+00:00</updated><id>https://sarkarsrijon.github.io/feed.xml</id><title type="html">blank</title><subtitle>A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
 </subtitle><entry><title type="html">Virtual Measurement, or Seeing What Is Hard to See</title><link href="https://sarkarsrijon.github.io/blog/2026/virtual-measurement/" rel="alternate" type="text/html" title="Virtual Measurement, or Seeing What Is Hard to See" /><published>2026-11-30T12:10:00+00:00</published><updated>2026-11-30T12:10:00+00:00</updated><id>https://sarkarsrijon.github.io/blog/2026/virtual-measurement</id><content type="html" xml:base="https://sarkarsrijon.github.io/blog/2026/virtual-measurement/"><![CDATA[<p><em>Context: This is one of three investment theses I prepared for the Bessemer Venture Partners analyst Superday in December 2026. The other two are <a href="/blog/2026/physics-middle-path/">the physics middle path</a> and <a href="/blog/2026/compute-follows-power/">compute follows power</a>. All three share one thread: the most valuable AI companies in the physical world will combine what we already know, such as physics and cheap existing measurements, with modest amounts of new data, instead of brute-forcing everything from scratch. All three also grow out of the problem I work on most, inverse problems: reconstructing what you can’t observe from what you can measure.</em></p>
 
 <p><strong>Thesis:</strong> cheap images and sensors, read by AI, are starting to predict measurements that used to be expensive, slow, destructive or impossible. The value shifts from the instrument to the software that does the translation, and to the data that piles up every time it runs.</p>
@@ -519,142 +519,7 @@
 
 <hr />
 
-<p><em>Last updated: December 2026</em></p>]]></content><author><name></name></author><category term="sample-posts" /><category term="investing-thesis" /><summary type="html"><![CDATA[AI is moving to wherever electricity and cooling arrive fastest]]></summary></entry><entry><title type="html">The Imaging Revolution in Biology and Medicine</title><link href="https://sarkarsrijon.github.io/blog/2025/imaging/" rel="alternate" type="text/html" title="The Imaging Revolution in Biology and Medicine" /><published>2025-12-31T00:00:00+00:00</published><updated>2025-12-31T00:00:00+00:00</updated><id>https://sarkarsrijon.github.io/blog/2025/imaging</id><content type="html" xml:base="https://sarkarsrijon.github.io/blog/2025/imaging/"><![CDATA[<h1 id="the-imaging-revolution-in-biology-and-medicine">The Imaging Revolution in Biology and Medicine</h1>
-
-<h2 id="1-why-imaging-is-becoming-central">1. Why Imaging is Becoming Central</h2>
-
-<p><strong>Abstract:</strong> Outside school, over both past summers, I pursued numerical math and computational biology research, where I developed regularized inverse solvers for ill-posed problems and a deep CNN for brain tumor subtype classification, respectively, at Emory College and Mayo Clinic. The commonality between the two was focused on imaging modalities, where the former involved deblurring CT scans and the latter classifying multiparametric MRI. Alongside these, I would also perform protein design &amp; structural biology research at Winship Cancer Institute, which led me to understand the imaging modality of Cryo-EM too. Hence, this piece entails a flavor of personal interest and motivation. For the same reason, I’m lately finding myself considering my PhD interest in the intersection of engineering and computational math that I have always wanted to blend together; as I fathom, imaging comes in all spheres, from patterns in biology to signals in robotics.</p>
-
-<h3 id="imaging-as-a-primary-data-modality">Imaging as a Primary Data Modality</h3>
-
-<p>Imaging has turned into a primary data modality, instead of a mere diagnostic readout:</p>
-
-<ul>
-  <li><strong>In biology:</strong> High-throughput spatial and live-cell imaging maps showcase where things are and how they behave, not just what’s there.</li>
-  <li><strong>In structural biology:</strong> Cryo-EM, biophysical measurements, and simulation transform proteins into continuous 3D ensembles, rather than static structures.</li>
-  <li><strong>In medicine, radiology, and pathology:</strong> Imaging is becoming pixel-level phenotypes for AI, tightly tied to genomics and clinical outcomes.</li>
-  <li><strong>In new environments (space, microgravity):</strong> Imaging is often the only pragmatic way to observe processes as they unravel.</li>
-</ul>
-
-<hr />
-
-<h2 id="2-current-landscape-key-company-archetypes">2. Current Landscape: Key Company Archetypes</h2>
-
-<h3 id="21-noetik-dcvc-etc">2.1 Noetik (DCVC, etc.)</h3>
-
-<p>Noetik is a great example of the new generation of imaging-centric biotech companies:</p>
-
-<ul>
-  <li>Uses self-supervised ML and high-throughput spatial biology to map tumor biology and discover immunotherapy targets in the TME</li>
-  <li>Generates hundreds of terabytes of genomic, transcriptomic, and proteomic data from cells and tissues, explicitly to feed transformer-based models <a href="#references">[1]</a></li>
-  <li>Built <strong>OCTO-VirtualCell</strong>, a foundation model capturing cell and tissue behavior, and <strong>Perturb-map</strong>, a high-throughput in vivo perturbation system unveiling oncological targets <a href="#references">[2]</a></li>
-  <li>Raised a <strong>$40M Series A</strong> led by Polaris, with participation from Khosla, Wittington, Breakout, and DCVC <a href="#references">[3]</a>, to advance precision oncology using these multimodal, high-dimensional datasets</li>
-</ul>
-
-<h3 id="22-peptone-bessemer-etc">2.2 Peptone (Bessemer, etc.)</h3>
-
-<p>Peptone arrives from an angle of structural biology and biophysical chemistry into the imaging realm:</p>
-
-<ul>
-  <li>Focuses on <strong>intrinsically disordered proteins (IDPs)</strong>, highly flexible, structurally heterogeneous proteins that are often undruggable by classical structure-based methods or indeterministic by SOTA platforms, including AlphaFold</li>
-  <li>Their tech combines tailored mass spectrometry, physics-informed ML, and specialized labs to model disordered proteins and identify invisible (hidden) small-molecule pockets in the conformation <a href="#references">[4]</a></li>
-  <li>Bessemer, in its Series A investment thesis, framed this as bringing order to disordered proteins via machine learning, repositioning IDPs as druggable</li>
-  <li>Raised a <strong>$40M Series A</strong> led by F-Prime and Bessemer <a href="#references">[5]</a> to build an advanced facility for solving complex IDP structures at scale</li>
-</ul>
-
-<h3 id="23-cz-biohubs">2.3 CZ Biohubs</h3>
-
-<p>Institutions like Chan Zuckerberg have pushed imaging incredibly by:</p>
-
-<ul>
-  <li>Massive investments in light-sheet microscopy <a href="#references">[6]</a> extending to LLSM, adaptive optics, and custom scopes</li>
-  <li>Large programs to map cellular and tissue atlases via imaging and genomics</li>
-  <li>A strong emphasis on <strong>open tools</strong>: hardware designs, software, and datasets</li>
-  <li>Creating new modalities and benchmark datasets for other methods</li>
-</ul>
-
-<p><em>Similar roles are played by teams at the Allen Institute for Brain Science and Integrative Imaging at Janelia.</em></p>
-
-<h3 id="24-inkspace-imaging">2.4 InkSpace Imaging</h3>
-
-<p>InkSpace Imaging is developing lightweight, portable MRI systems:</p>
-
-<ul>
-  <li>Utilize advanced metamaterials, flexible RF coils, low-field MRI physics, and patient-centric design</li>
-  <li>By replacing massive superconducting magnets, they enable portability</li>
-  <li>Deployable in non-hospital settings and usable for pediatric and claustrophobic patients, presents a huge market</li>
-  <li>Potentiating compatibility with bedside or emergency environments, representing an infrastructure and hardware switch</li>
-</ul>
-
-<h3 id="25-radiology-and-clinical-imaging-beyond-ai-diagnostics">2.5 Radiology and Clinical Imaging beyond AI diagnostics</h3>
-
-<p>In clinical care, we’re seeing:</p>
-
-<ul>
-  <li><strong>Radiology AI</strong> (e.g., in stroke, pulmonary embolism, oncology) turning images into structured risk scores, triage signals, and quantitative biomarkers</li>
-  <li><strong>Pathology imaging</strong> (whole-slide scanners) is becoming more common and feeding ML for grading, subtyping, and prognosis</li>
-  <li><strong>Functional imaging</strong> (e.g., cardiac CT/FFR, perfusion imaging) being used for computationally derived metrics and inverse problems</li>
-</ul>
-
-<hr />
-
-<h2 id="3-gaps-opportunities-and-emphasis">3. Gaps, Opportunities, and Emphasis</h2>
-
-<p>Areas where further potential could be tapped, not yet industrialized.</p>
-
-<h3 id="31-early-in-space-imagingmicrogravity-phenotyping">3.1 Early In-Space Imaging/Microgravity Phenotyping</h3>
-
-<ul>
-  <li>Imaging of crystals, cells, tissues, and materials in low-Earth orbit <a href="#references">[7]</a></li>
-  <li>Still mostly research-oriented or pilot-commercial rather than scaled business lines</li>
-  <li>Coupled tightly to biomanufacturing</li>
-</ul>
-
-<h3 id="32-multimodal-integration-is-still-nascent">3.2 Multimodal Integration is Still Nascent</h3>
-
-<p>Despite a variety of imaging platforms and versatile omics &amp; clinical data, seamless fusion of imaging + genomics + transcriptomics + proteomics + EHR at the individual-patient level is nonexistent.</p>
-
-<p><strong>Key challenges</strong> <a href="#references">[8]</a>:</p>
-<ul>
-  <li>Lack of robust end-to-end tooling to go from raw images → features → multimodal joint models → decisions</li>
-  <li>Need for tools for registering and analyzing time-series imaging data across years to preserve longitudinal or dynamical modalities for disease trajectories in vivo</li>
-</ul>
-
-<h3 id="33-imaging-native-trial-infrastructure">3.3 Imaging-Native Trial Infrastructure</h3>
-
-<p>Clinical trials still underuse imaging:</p>
-
-<ul>
-  <li>Imaging endpoints are often manually measured, inconsistently, and radiological &amp; pathological images are at times siloed from biomarker and clinical data</li>
-  <li>Few clinical trials are designed with AI-readable imaging endpoints from the ground up</li>
-</ul>
-
-<p><strong>Opportunity:</strong> CRO/CDMO-like organizations that design and run imaging-intensive trials, roping standardized acquisition protocols, automated feature extraction, and holistic integration with molecular and clinical endpoints. This would be highly valuable in oncology, cardiology, neurology, and inflammatory diseases.</p>
-
-<hr />
-
-<h2 id="conclusion">Conclusion</h2>
-
-<p>We see a powerful convergent thesis that whoever controls the imaging stacks, hardware, acquisition, annotations, and models would control one of the most powerful representations in bio, health, and pharma. VC firms heavily active here include: DCVC, Bessemer, a16z, General Catalyst, Khosla, Insight, etc.</p>
-
-<hr />
-
-<h2 id="references">References</h2>
-
-<ol>
-  <li><a href="https://www.businesswire.com/news/home/20230907509972/en/Noetik-Raises-%2414-Million-Seed-Financing-to-Revolutionize-Cancer-Immunotherapy-Using-Artificial-Intelligence">Noetik Raises $14 Million Seed Financing to Revolutionize Cancer Immunotherapy Using Artificial Intelligence</a></li>
-  <li><a href="https://www.noetik.bio/news/aacr-2025">Noetik Presents Multimodal Discovery Engines at AACR 2025: OCTO-virtual cell and Perturb-map</a></li>
-  <li><a href="https://www.dcvc.com/news-insights/dcvc-leads-14-million-seed-round-to-support-noetik/">DCVC Leads $14 Million Seed Round for Noetik</a></li>
-  <li><a href="https://www.peptone.bio/technology">Technology - Peptone -  The Intrinsically Disordered Proteins Company</a></li>
-  <li><a href="https://www.bvp.com/companies">Companies - Bessemer Venture Partners</a></li>
-  <li><a href="https://biohub.org/news/cz-biohub-built-daxi-microscope-advances-light-sheet-imaging/">CZ Biohub-built ‘DaXi’ microscope advances light-sheet imaging</a></li>
-  <li><a href="https://lifescivc.com/2025/05/boosters-and-biologics-is-space-based-biomanufacturing-real/">Boosters and Biologics: Is Space-Based Biomanufacturing Real? - LifeSciVC</a></li>
-  <li><a href="https://srijonsarkar.substack.com/p/ground-truth-differs">Ground Truth Differs - Rickochet Substack</a></li>
-</ol>
-
-<hr />
-
-<p><em>Last updated: December 2025</em></p>]]></content><author><name></name></author><category term="sample-posts" /><category term="investing-thesis" /><summary type="html"><![CDATA[A central modality with lessons from the past three years]]></summary></entry><entry><title type="html">Tikhonov Regularization with Arnoldi and Newton’s Method</title><link href="https://sarkarsrijon.github.io/blog/2025/atik-method/" rel="alternate" type="text/html" title="Tikhonov Regularization with Arnoldi and Newton’s Method" /><published>2025-12-25T20:56:00+00:00</published><updated>2025-12-25T20:56:00+00:00</updated><id>https://sarkarsrijon.github.io/blog/2025/atik-method</id><content type="html" xml:base="https://sarkarsrijon.github.io/blog/2025/atik-method/"><![CDATA[<h1 id="lemma">Lemma</h1>
+<p><em>Last updated: December 2026</em></p>]]></content><author><name></name></author><category term="sample-posts" /><category term="investing-thesis" /><summary type="html"><![CDATA[AI is moving to wherever electricity and cooling arrive fastest]]></summary></entry><entry><title type="html">Tikhonov Regularization with Arnoldi and Newton’s Method</title><link href="https://sarkarsrijon.github.io/blog/2025/atik-method/" rel="alternate" type="text/html" title="Tikhonov Regularization with Arnoldi and Newton’s Method" /><published>2025-12-25T20:56:00+00:00</published><updated>2025-12-25T20:56:00+00:00</updated><id>https://sarkarsrijon.github.io/blog/2025/atik-method</id><content type="html" xml:base="https://sarkarsrijon.github.io/blog/2025/atik-method/"><![CDATA[<h1 id="lemma">Lemma</h1>
 
 <p>In</p>
 
@@ -795,7 +660,7 @@ sequenceDiagram
 </code></pre></div></div>
 
 <div class="jekyll-diagrams diagrams mermaid">
-  <svg id="mermaid-1796537354037" width="100%" xmlns="http://www.w3.org/2000/svg" height="100%" style="max-width:450px;" viewBox="-50 -10 450 231"><style>#mermaid-1796537354037 .label{font-family:trebuchet ms,verdana,arial;color:#333}#mermaid-1796537354037 .node circle,#mermaid-1796537354037 .node ellipse,#mermaid-1796537354037 .node polygon,#mermaid-1796537354037 .node rect{fill:#ececff;stroke:#9370db;stroke-width:1px}#mermaid-1796537354037 .node.clickable{cursor:pointer}#mermaid-1796537354037 .arrowheadPath{fill:#333}#mermaid-1796537354037 .edgePath .path{stroke:#333;stroke-width:1.5px}#mermaid-1796537354037 .edgeLabel{background-color:#e8e8e8}#mermaid-1796537354037 .cluster rect{fill:#ffffde!important;stroke:#aa3!important;stroke-width:1px!important}#mermaid-1796537354037 .cluster text{fill:#333}#mermaid-1796537354037 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:trebuchet ms,verdana,arial;font-size:12px;background:#ffffde;border:1px solid #aa3;border-radius:2px;pointer-events:none;z-index:100}#mermaid-1796537354037 .actor{stroke:#ccf;fill:#ececff}#mermaid-1796537354037 text.actor{fill:#000;stroke:none}#mermaid-1796537354037 .actor-line{stroke:grey}#mermaid-1796537354037 .messageLine0{marker-end:"url(#arrowhead)"}#mermaid-1796537354037 .messageLine0,#mermaid-1796537354037 .messageLine1{stroke-width:1.5;stroke-dasharray:"2 2";stroke:#333}#mermaid-1796537354037 #arrowhead{fill:#333}#mermaid-1796537354037 #crosshead path{fill:#333!important;stroke:#333!important}#mermaid-1796537354037 .messageText{fill:#333;stroke:none}#mermaid-1796537354037 .labelBox{stroke:#ccf;fill:#ececff}#mermaid-1796537354037 .labelText,#mermaid-1796537354037 .loopText{fill:#000;stroke:none}#mermaid-1796537354037 .loopLine{stroke-width:2;stroke-dasharray:"2 2";marker-end:"url(#arrowhead)";stroke:#ccf}#mermaid-1796537354037 .note{stroke:#aa3;fill:#fff5ad}#mermaid-1796537354037 .noteText{fill:#000;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:14px}#mermaid-1796537354037 .section{stroke:none;opacity:.2}#mermaid-1796537354037 .section0{fill:rgba(102,102,255,.49)}#mermaid-1796537354037 .section2{fill:#fff400}#mermaid-1796537354037 .section1,#mermaid-1796537354037 .section3{fill:#fff;opacity:.2}#mermaid-1796537354037 .sectionTitle0,#mermaid-1796537354037 .sectionTitle1,#mermaid-1796537354037 .sectionTitle2,#mermaid-1796537354037 .sectionTitle3{fill:#333}#mermaid-1796537354037 .sectionTitle{text-anchor:start;font-size:11px;text-height:14px}#mermaid-1796537354037 .grid .tick{stroke:#d3d3d3;opacity:.3;shape-rendering:crispEdges}#mermaid-1796537354037 .grid path{stroke-width:0}#mermaid-1796537354037 .today{fill:none;stroke:red;stroke-width:2px}#mermaid-1796537354037 .task{stroke-width:2}#mermaid-1796537354037 .taskText{text-anchor:middle;font-size:11px}#mermaid-1796537354037 .taskTextOutsideRight{fill:#000;text-anchor:start;font-size:11px}#mermaid-1796537354037 .taskTextOutsideLeft{fill:#000;text-anchor:end;font-size:11px}#mermaid-1796537354037 .taskText0,#mermaid-1796537354037 .taskText1,#mermaid-1796537354037 .taskText2,#mermaid-1796537354037 .taskText3{fill:#fff}#mermaid-1796537354037 .task0,#mermaid-1796537354037 .task1,#mermaid-1796537354037 .task2,#mermaid-1796537354037 .task3{fill:#8a90dd;stroke:#534fbc}#mermaid-1796537354037 .taskTextOutside0,#mermaid-1796537354037 .taskTextOutside1,#mermaid-1796537354037 .taskTextOutside2,#mermaid-1796537354037 .taskTextOutside3{fill:#000}#mermaid-1796537354037 .active0,#mermaid-1796537354037 .active1,#mermaid-1796537354037 .active2,#mermaid-1796537354037 .active3{fill:#bfc7ff;stroke:#534fbc}#mermaid-1796537354037 .activeText0,#mermaid-1796537354037 .activeText1,#mermaid-1796537354037 .activeText2,#mermaid-1796537354037 .activeText3{fill:#000!important}#mermaid-1796537354037 .done0,#mermaid-1796537354037 .done1,#mermaid-1796537354037 .done2,#mermaid-1796537354037 .done3{stroke:grey;fill:#d3d3d3;stroke-width:2}#mermaid-1796537354037 .doneText0,#mermaid-1796537354037 .doneText1,#mermaid-1796537354037 .doneText2,#mermaid-1796537354037 .doneText3{fill:#000!important}#mermaid-1796537354037 .crit0,#mermaid-1796537354037 .crit1,#mermaid-1796537354037 .crit2,#mermaid-1796537354037 .crit3{stroke:#f88;fill:red;stroke-width:2}#mermaid-1796537354037 .activeCrit0,#mermaid-1796537354037 .activeCrit1,#mermaid-1796537354037 .activeCrit2,#mermaid-1796537354037 .activeCrit3{stroke:#f88;fill:#bfc7ff;stroke-width:2}#mermaid-1796537354037 .doneCrit0,#mermaid-1796537354037 .doneCrit1,#mermaid-1796537354037 .doneCrit2,#mermaid-1796537354037 .doneCrit3{stroke:#f88;fill:#d3d3d3;stroke-width:2;cursor:pointer;shape-rendering:crispEdges}#mermaid-1796537354037 .activeCritText0,#mermaid-1796537354037 .activeCritText1,#mermaid-1796537354037 .activeCritText2,#mermaid-1796537354037 .activeCritText3,#mermaid-1796537354037 .doneCritText0,#mermaid-1796537354037 .doneCritText1,#mermaid-1796537354037 .doneCritText2,#mermaid-1796537354037 .doneCritText3{fill:#000!important}#mermaid-1796537354037 .titleText{text-anchor:middle;font-size:18px;fill:#000}#mermaid-1796537354037 g.classGroup text{fill:#9370db;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:10px}#mermaid-1796537354037 g.classGroup rect{fill:#ececff;stroke:#9370db}#mermaid-1796537354037 g.classGroup line{stroke:#9370db;stroke-width:1}#mermaid-1796537354037 .classLabel .box{stroke:none;stroke-width:0;fill:#ececff;opacity:.5}#mermaid-1796537354037 .classLabel .label{fill:#9370db;font-size:10px}#mermaid-1796537354037 .relation{stroke:#9370db;stroke-width:1;fill:none}#mermaid-1796537354037 #compositionEnd,#mermaid-1796537354037 #compositionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796537354037 #aggregationEnd,#mermaid-1796537354037 #aggregationStart{fill:#ececff;stroke:#9370db;stroke-width:1}#mermaid-1796537354037 #dependencyEnd,#mermaid-1796537354037 #dependencyStart,#mermaid-1796537354037 #extensionEnd,#mermaid-1796537354037 #extensionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796537354037 .branch-label,#mermaid-1796537354037 .commit-id,#mermaid-1796537354037 .commit-msg{fill:#d3d3d3;color:#d3d3d3}</style><style>#mermaid-1796537354037 {
+  <svg id="mermaid-1796537380116" width="100%" xmlns="http://www.w3.org/2000/svg" height="100%" style="max-width:450px;" viewBox="-50 -10 450 231"><style>#mermaid-1796537380116 .label{font-family:trebuchet ms,verdana,arial;color:#333}#mermaid-1796537380116 .node circle,#mermaid-1796537380116 .node ellipse,#mermaid-1796537380116 .node polygon,#mermaid-1796537380116 .node rect{fill:#ececff;stroke:#9370db;stroke-width:1px}#mermaid-1796537380116 .node.clickable{cursor:pointer}#mermaid-1796537380116 .arrowheadPath{fill:#333}#mermaid-1796537380116 .edgePath .path{stroke:#333;stroke-width:1.5px}#mermaid-1796537380116 .edgeLabel{background-color:#e8e8e8}#mermaid-1796537380116 .cluster rect{fill:#ffffde!important;stroke:#aa3!important;stroke-width:1px!important}#mermaid-1796537380116 .cluster text{fill:#333}#mermaid-1796537380116 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:trebuchet ms,verdana,arial;font-size:12px;background:#ffffde;border:1px solid #aa3;border-radius:2px;pointer-events:none;z-index:100}#mermaid-1796537380116 .actor{stroke:#ccf;fill:#ececff}#mermaid-1796537380116 text.actor{fill:#000;stroke:none}#mermaid-1796537380116 .actor-line{stroke:grey}#mermaid-1796537380116 .messageLine0{marker-end:"url(#arrowhead)"}#mermaid-1796537380116 .messageLine0,#mermaid-1796537380116 .messageLine1{stroke-width:1.5;stroke-dasharray:"2 2";stroke:#333}#mermaid-1796537380116 #arrowhead{fill:#333}#mermaid-1796537380116 #crosshead path{fill:#333!important;stroke:#333!important}#mermaid-1796537380116 .messageText{fill:#333;stroke:none}#mermaid-1796537380116 .labelBox{stroke:#ccf;fill:#ececff}#mermaid-1796537380116 .labelText,#mermaid-1796537380116 .loopText{fill:#000;stroke:none}#mermaid-1796537380116 .loopLine{stroke-width:2;stroke-dasharray:"2 2";marker-end:"url(#arrowhead)";stroke:#ccf}#mermaid-1796537380116 .note{stroke:#aa3;fill:#fff5ad}#mermaid-1796537380116 .noteText{fill:#000;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:14px}#mermaid-1796537380116 .section{stroke:none;opacity:.2}#mermaid-1796537380116 .section0{fill:rgba(102,102,255,.49)}#mermaid-1796537380116 .section2{fill:#fff400}#mermaid-1796537380116 .section1,#mermaid-1796537380116 .section3{fill:#fff;opacity:.2}#mermaid-1796537380116 .sectionTitle0,#mermaid-1796537380116 .sectionTitle1,#mermaid-1796537380116 .sectionTitle2,#mermaid-1796537380116 .sectionTitle3{fill:#333}#mermaid-1796537380116 .sectionTitle{text-anchor:start;font-size:11px;text-height:14px}#mermaid-1796537380116 .grid .tick{stroke:#d3d3d3;opacity:.3;shape-rendering:crispEdges}#mermaid-1796537380116 .grid path{stroke-width:0}#mermaid-1796537380116 .today{fill:none;stroke:red;stroke-width:2px}#mermaid-1796537380116 .task{stroke-width:2}#mermaid-1796537380116 .taskText{text-anchor:middle;font-size:11px}#mermaid-1796537380116 .taskTextOutsideRight{fill:#000;text-anchor:start;font-size:11px}#mermaid-1796537380116 .taskTextOutsideLeft{fill:#000;text-anchor:end;font-size:11px}#mermaid-1796537380116 .taskText0,#mermaid-1796537380116 .taskText1,#mermaid-1796537380116 .taskText2,#mermaid-1796537380116 .taskText3{fill:#fff}#mermaid-1796537380116 .task0,#mermaid-1796537380116 .task1,#mermaid-1796537380116 .task2,#mermaid-1796537380116 .task3{fill:#8a90dd;stroke:#534fbc}#mermaid-1796537380116 .taskTextOutside0,#mermaid-1796537380116 .taskTextOutside1,#mermaid-1796537380116 .taskTextOutside2,#mermaid-1796537380116 .taskTextOutside3{fill:#000}#mermaid-1796537380116 .active0,#mermaid-1796537380116 .active1,#mermaid-1796537380116 .active2,#mermaid-1796537380116 .active3{fill:#bfc7ff;stroke:#534fbc}#mermaid-1796537380116 .activeText0,#mermaid-1796537380116 .activeText1,#mermaid-1796537380116 .activeText2,#mermaid-1796537380116 .activeText3{fill:#000!important}#mermaid-1796537380116 .done0,#mermaid-1796537380116 .done1,#mermaid-1796537380116 .done2,#mermaid-1796537380116 .done3{stroke:grey;fill:#d3d3d3;stroke-width:2}#mermaid-1796537380116 .doneText0,#mermaid-1796537380116 .doneText1,#mermaid-1796537380116 .doneText2,#mermaid-1796537380116 .doneText3{fill:#000!important}#mermaid-1796537380116 .crit0,#mermaid-1796537380116 .crit1,#mermaid-1796537380116 .crit2,#mermaid-1796537380116 .crit3{stroke:#f88;fill:red;stroke-width:2}#mermaid-1796537380116 .activeCrit0,#mermaid-1796537380116 .activeCrit1,#mermaid-1796537380116 .activeCrit2,#mermaid-1796537380116 .activeCrit3{stroke:#f88;fill:#bfc7ff;stroke-width:2}#mermaid-1796537380116 .doneCrit0,#mermaid-1796537380116 .doneCrit1,#mermaid-1796537380116 .doneCrit2,#mermaid-1796537380116 .doneCrit3{stroke:#f88;fill:#d3d3d3;stroke-width:2;cursor:pointer;shape-rendering:crispEdges}#mermaid-1796537380116 .activeCritText0,#mermaid-1796537380116 .activeCritText1,#mermaid-1796537380116 .activeCritText2,#mermaid-1796537380116 .activeCritText3,#mermaid-1796537380116 .doneCritText0,#mermaid-1796537380116 .doneCritText1,#mermaid-1796537380116 .doneCritText2,#mermaid-1796537380116 .doneCritText3{fill:#000!important}#mermaid-1796537380116 .titleText{text-anchor:middle;font-size:18px;fill:#000}#mermaid-1796537380116 g.classGroup text{fill:#9370db;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:10px}#mermaid-1796537380116 g.classGroup rect{fill:#ececff;stroke:#9370db}#mermaid-1796537380116 g.classGroup line{stroke:#9370db;stroke-width:1}#mermaid-1796537380116 .classLabel .box{stroke:none;stroke-width:0;fill:#ececff;opacity:.5}#mermaid-1796537380116 .classLabel .label{fill:#9370db;font-size:10px}#mermaid-1796537380116 .relation{stroke:#9370db;stroke-width:1;fill:none}#mermaid-1796537380116 #compositionEnd,#mermaid-1796537380116 #compositionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796537380116 #aggregationEnd,#mermaid-1796537380116 #aggregationStart{fill:#ececff;stroke:#9370db;stroke-width:1}#mermaid-1796537380116 #dependencyEnd,#mermaid-1796537380116 #dependencyStart,#mermaid-1796537380116 #extensionEnd,#mermaid-1796537380116 #extensionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796537380116 .branch-label,#mermaid-1796537380116 .commit-id,#mermaid-1796537380116 .commit-msg{fill:#d3d3d3;color:#d3d3d3}</style><style>#mermaid-1796537380116 {
     color: rgb(0, 0, 0);
     font: normal normal 400 normal 16px / normal "Times New Roman";
   }</style><g></g><g><line id="actor0" x1="75" y1="5" x2="75" y2="220" class="actor-line" stroke-width="0.5px" stroke="#999"></line><rect x="0" y="0" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="75" y="32.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="75" dy="0">John</tspan></text></g><g><line id="actor1" x1="275" y1="5" x2="275" y2="220" class="actor-line" stroke-width="0.5px" stroke="#999"></line><rect x="200" y="0" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="275" y="32.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="275" dy="0">Alice</tspan></text></g><defs><marker id="arrowhead" refX="5" refY="2" markerWidth="6" markerHeight="4" orient="auto"><path d="M 0,0 V 4 L6,2 Z"></path></marker></defs><defs><marker id="crosshead" markerWidth="15" markerHeight="8" orient="auto" refX="16" refY="4"><path fill="black" stroke="#000000" stroke-width="1px" d="M 9,2 V 6 L16,4 Z" style="stroke-dasharray: 0, 0;"></path><path fill="none" stroke="#000000" stroke-width="1px" d="M 0,1 L 6,7 M 6,1 L 0,7" style="stroke-dasharray: 0, 0;"></path></marker></defs><g><text x="175" y="93" class="messageText" style="text-anchor: middle;">Hello John, how are you?</text><line x1="275" y1="100" x2="75" y2="100" class="messageLine0" stroke-width="2" stroke="black" marker-end="url(#arrowhead)" style="fill: none;"></line></g><g><text x="175" y="128" class="messageText" style="text-anchor: middle;">Great!</text><line x1="75" y1="135" x2="275" y2="135" class="messageLine1" stroke-width="2" stroke="black" marker-end="url(#arrowhead)" style="stroke-dasharray: 3, 3; fill: none;"></line></g><g><rect x="0" y="155" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="75" y="187.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="75" dy="0">John</tspan></text></g><g><rect x="200" y="155" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="275" y="187.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="275" dy="0">Alice</tspan></text></g></svg>
@@ -1087,4 +952,36 @@ This line is part of the same quote.</p>
 <p>This line is separated from the one above by two newlines, so it will be a <em>separate paragraph</em>.</p>
 
 <p>This line is also a separate paragraph, but…
-This line is only separated by a single newline, so it’s a separate line in the <em>same paragraph</em>.</p>]]></content><author><name>Albert Einstein</name></author><summary type="html"><![CDATA[an example of a distill-style blog post and main elements]]></summary></entry></feed>
+This line is only separated by a single newline, so it’s a separate line in the <em>same paragraph</em>.</p>]]></content><author><name>Albert Einstein</name></author><summary type="html"><![CDATA[an example of a distill-style blog post and main elements]]></summary></entry><entry><title type="html">a post with github metadata</title><link href="https://sarkarsrijon.github.io/blog/2020/github-metadata/" rel="alternate" type="text/html" title="a post with github metadata" /><published>2020-09-28T21:01:00+00:00</published><updated>2020-09-28T21:01:00+00:00</updated><id>https://sarkarsrijon.github.io/blog/2020/github-metadata</id><content type="html" xml:base="https://sarkarsrijon.github.io/blog/2020/github-metadata/"><![CDATA[<p>A sample blog page that demonstrates the accessing of github meta data.</p>
+
+<h2 id="what-does-github-metadata-do">What does Github-MetaData do?</h2>
+<ul>
+  <li>Propagates the site.github namespace with repository metadata</li>
+  <li>Setting site variables :
+    <ul>
+      <li>site.title</li>
+      <li>site.description</li>
+      <li>site.url</li>
+      <li>site.baseurl</li>
+    </ul>
+  </li>
+  <li>Accessing the metadata - duh.</li>
+  <li>Generating edittable links.</li>
+</ul>
+
+<h2 id="additional-reading">Additional Reading</h2>
+<ul>
+  <li>If you’re recieving incorrect/missing data, you may need to perform a Github API<a href="https://github.com/jekyll/github-metadata/blob/master/docs/authentication.md"> authentication</a>.</li>
+  <li>Go through this <a href="https://jekyll.github.io/github-metadata/">README</a> for more details on the topic.</li>
+  <li><a href="https://github.com/jekyll/github-metadata/blob/master/docs/site.github.md">This page</a> highlights all the feilds you can access with github-metadata.
+<br /></li>
+</ul>
+
+<h2 id="example-metadata">Example MetaData</h2>
+<ul>
+  <li>Host Name :</li>
+  <li>URL :</li>
+  <li>BaseURL :</li>
+  <li>Archived :</li>
+  <li>Contributors :</li>
+</ul>]]></content><author><name></name></author><category term="sample-posts" /><category term="external-services" /><summary type="html"><![CDATA[a quick run down on accessing github metadata.]]></summary></entry></feed>

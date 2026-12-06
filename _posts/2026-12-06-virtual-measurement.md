@@ -8,7 +8,7 @@ categories: sample-posts
 related_posts: false
 ---
 
-_Context: this is one of three investment theses I prepared for the Bessemer Venture Partners analyst Superday in December 2026. The other two are [the physics middle path](/blog/2026/physics-middle-path/) and [compute follows power](/blog/2026/compute-follows-power/). All three share one thread: the most valuable AI companies in the physical world will combine what we already know, such as physics and cheap existing measurements, with modest amounts of new data, instead of brute-forcing everything from scratch. All three also grow out of the problem I work on most, inverse problems: reconstructing what you can't observe from what you can measure._
+_Context: This is one of three investment theses I prepared for the Bessemer Venture Partners analyst Superday in December 2026. The other two are [the physics middle path](/blog/2026/physics-middle-path/) and [compute follows power](/blog/2026/compute-follows-power/). All three share one thread: the most valuable AI companies in the physical world will combine what we already know, such as physics and cheap existing measurements, with modest amounts of new data, instead of brute-forcing everything from scratch. All three also grow out of the problem I work on most, inverse problems: reconstructing what you can't observe from what you can measure._
 
 **Thesis:** cheap images and sensors, read by AI, are starting to predict measurements that used to be expensive, slow, destructive or impossible. The value shifts from the instrument to the software that does the translation, and to the data that piles up every time it runs.
 

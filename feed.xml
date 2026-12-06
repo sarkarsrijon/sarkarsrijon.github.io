@@ -1,5 +1,179 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sarkarsrijon.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sarkarsrijon.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-06T06:05:00+00:00</updated><id>https://sarkarsrijon.github.io/feed.xml</id><title type="html">blank</title><subtitle>A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
-</subtitle><entry><title type="html">Compute Follows Power</title><link href="https://sarkarsrijon.github.io/blog/2026/compute-follows-power/" rel="alternate" type="text/html" title="Compute Follows Power" /><published>2026-11-30T12:00:00+00:00</published><updated>2026-11-30T12:00:00+00:00</updated><id>https://sarkarsrijon.github.io/blog/2026/compute-follows-power</id><content type="html" xml:base="https://sarkarsrijon.github.io/blog/2026/compute-follows-power/"><![CDATA[<p><em>Context: This is the third, backup thesis I prepared for the Bessemer Venture Partners analyst Superday in December 2026, alongside <a href="/blog/2026/virtual-measurement/">virtual measurement</a> and <a href="/blog/2026/physics-middle-path/">the physics middle path</a>. It picks up where <a href="/blog/2026/space/">my space post</a> left off: if orbit is a serious place for compute, it’s because power and cooling, not chips, have become the binding constraint.</em></p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sarkarsrijon.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sarkarsrijon.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-06T06:05:24+00:00</updated><id>https://sarkarsrijon.github.io/feed.xml</id><title type="html">blank</title><subtitle>A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+</subtitle><entry><title type="html">The Physics Middle Path Between Next-Token Models and World Models</title><link href="https://sarkarsrijon.github.io/blog/2026/physics-middle-path/" rel="alternate" type="text/html" title="The Physics Middle Path Between Next-Token Models and World Models" /><published>2026-11-30T12:05:00+00:00</published><updated>2026-11-30T12:05:00+00:00</updated><id>https://sarkarsrijon.github.io/blog/2026/physics-middle-path</id><content type="html" xml:base="https://sarkarsrijon.github.io/blog/2026/physics-middle-path/"><![CDATA[<p><em>Context: This is one of three investment theses I prepared for the Bessemer Venture Partners analyst Superday in December 2026. The other two are <a href="/blog/2026/virtual-measurement/">virtual measurement</a> and <a href="/blog/2026/compute-follows-power/">compute follows power</a>. This one is the most personal: it is roughly the commercial version of the research I do on reduced-order physical models and inverse problems.</em></p>
+
+<p><strong>Thesis:</strong> today’s AI sits at two data-hungry extremes. At one end, language models learn by predicting the next token from trillions of words. At the other, world models try to learn how the physical world behaves from endless video, including video games. In between is a faster, cheaper path: simulators that build in the physics we already know and learn only what’s missing. They need far less data, are useful today, and can be trusted where mistakes are expensive.</p>
+
+<hr />
+
+<h2 id="1-the-problem">1. The Problem</h2>
+
+<ul>
+  <li><strong>Language models know a lot but don’t simulate the physical world.</strong> They learn patterns in text, not how a wing bends or a robot arm slips.</li>
+  <li><strong>World models are promising but enormously data-hungry.</strong> General Intuition trains action models on gameplay clips and raised a $320M Series A at a $2.3B valuation, led by Khosla Ventures <a href="#references">[1]</a>. World Labs, Decart and the big labs are chasing the same goal. Physical-AI funding reached $47.4B in the first half of 2026 <a href="#references">[2]</a>.</li>
+  <li><strong>Exact physics simulators are accurate but slow.</strong> A single engineering simulation can take hours or days, which limits how many designs get tested.</li>
+  <li><strong>Robots lack practice data.</strong> Collecting real-world experience is slow, expensive and sometimes dangerous.</li>
+</ul>
+
+<hr />
+
+<h2 id="2-why-now-attention-is-trickling-in">2. Why Now: Attention Is Trickling In</h2>
+
+<ul>
+  <li><strong>Engineering simulation is consolidating, and AI-native challengers are scaling.</strong> Synopsys bought Ansys for $35B <a href="#references">[3]</a>. PhysicsX raised $300M at a $2.4B valuation <a href="#references">[4]</a>.</li>
+  <li><strong>Simulation for robots is getting funded.</strong> Antioch raised a $32M Series A from Greylock to test robots in simulation calibrated to each customer’s hardware <a href="#references">[5]</a>.</li>
+  <li><strong>Investors are naming this frontier.</strong> Bessemer’s AI infrastructure roadmap lists world models and reinforcement-learning environments among its five frontiers for 2026 <a href="#references">[6]</a>.</li>
+  <li><strong>Models seem to learn shared structure of reality, and we can read it.</strong>
+    <ul>
+      <li>Goodfire, an interpretability company that raised a $150M Series B <a href="#references">[7]</a>, found that Arc Institute’s DNA model Evo 2 arranges bacterial species on a curved geometric surface whose distances roughly follow the tree of life <a href="#references">[8]</a>. Reading a model’s internal geometry recovered real biology.</li>
+      <li>“Plato’s Key” (Stanford Hazy Research blog, November 2026) showed that a single rotation, solved in closed form with no gradient training, let 12 independently trained language models from 8 families use each other’s internal representations of facts. Transfer reached a median 41% accuracy against a 55% ceiling, keeping about three-quarters of what is possible <a href="#references">[9]</a>. It supports the “Platonic Representation Hypothesis” that different models converge on a shared picture of the world <a href="#references">[10]</a>.</li>
+    </ul>
+  </li>
+</ul>
+
+<p><strong>Why this matters:</strong> if separately trained models converge on the same underlying structure, and that structure is geometric and readable, then we can build known structure (physics) in from the start, instead of making every model rediscover it from scratch.</p>
+
+<hr />
+
+<h2 id="3-the-solution-the-middle-path">3. The Solution: The Middle Path</h2>
+
+<ol>
+  <li><strong>Build in what we know.</strong> Conservation laws, material properties and equations of motion go into the simulator directly.</li>
+  <li><strong>Learn only what’s missing.</strong> AI fills the gap between the clean equations and the messy real system: friction, wear, manufacturing variation.</li>
+  <li><strong>Calibrate to reality.</strong> Tune the simulator to each real machine from a modest amount of measured data. This is the hard part and the moat, and mathematically it’s an inverse problem.</li>
+  <li><strong>Use it two ways.</strong> As fast surrogates that give engineers near-instant answers, and as calibrated practice worlds where robots learn and get tested before touching hardware.</li>
+</ol>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>Next-token models</th>
+      <th><strong>Physics middle path</strong></th>
+      <th>World models</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Learns from</td>
+      <td>Trillions of tokens</td>
+      <td>Known equations + modest measured data</td>
+      <td>Endless video and gameplay</td>
+    </tr>
+    <tr>
+      <td>Strength</td>
+      <td>Breadth of knowledge</td>
+      <td>Trusted answers soon, with error bars</td>
+      <td>General physical intuition, long term</td>
+    </tr>
+    <tr>
+      <td>Weakness</td>
+      <td>Doesn’t simulate physics</td>
+      <td>Needs the physics to be known</td>
+      <td>Data-hungry, hard to trust today</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>A sharp example is crystallization. Whether a drug or protein forms a crystal, and which crystal form it takes, depends on tiny energy differences that pattern-matching alone can’t see. In 1998 a more stable, less soluble form of the HIV drug ritonavir appeared and forced Abbott to reformulate. Physics-based crystal structure prediction with learned shortcuts beats either approach on its own.</p>
+
+<hr />
+
+<h2 id="4-the-long-term-loop">4. The Long-Term Loop</h2>
+
+<p>As AI gets better at mathematics and physics, the loop closes. Models help discover the equations that govern a system; those equations go back into simulators; and simulators generate the data that trains better models. Interpretability work like Goodfire’s suggests we can also pull scientific structure out of trained models directly. The companies that sit at that loop, combining physics, measurement and learning, have an advantage that pure data scale can’t easily copy.</p>
+
+<hr />
+
+<h2 id="5-my-premises">5. My Premises</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Premise</th>
+      <th>My weight</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>For most engineering and robotics problems, the governing physics is known well enough to build in</td>
+      <td>75%</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Building physics in cuts the data needed enough to matter commercially</td>
+      <td>70%</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Calibration to real systems, not the simulator itself, becomes the moat</td>
+      <td>60%</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Customers will pay for trusted answers with uncertainty estimates before world models mature</td>
+      <td>65%</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Conclusion:</strong> physics-first simulation companies win real revenue in the next five years, while world models are still maturing.</p>
+
+<hr />
+
+<h2 id="6-risks-what-would-make-me-wrong">6. Risks: What Would Make Me Wrong</h2>
+
+<ul>
+  <li><strong>The “bitter lesson.”</strong> With enough data and compute, general models have historically beaten hand-built knowledge, so world models could leapfrog. My answer: possibly in the long run, but engineers need trusted answers now, and the two approaches will likely merge, with physics as the starting point for learned models.</li>
+  <li><strong>Free tools.</strong> NVIDIA offers strong simulators (Isaac, Omniverse) for free.</li>
+  <li><strong>Incumbents add AI.</strong> Synopsys-Ansys and Siemens can bundle AI into tools engineers already use.</li>
+  <li><strong>Early evidence.</strong> Plato’s Key is a blog post, not peer-reviewed, and tests only simple factual recall in language models. Goodfire’s scientific results are promising but small-sample. I treat both as signals, not proof.</li>
+</ul>
+
+<hr />
+
+<h2 id="7-what-id-look-for-in-a-company">7. What I’d Look for in a Company</h2>
+
+<ul>
+  <li>A proprietary calibration loop with real customer systems, and data that improves with each deployment</li>
+  <li>Uncertainty estimates customers can defend to their own engineers and regulators</li>
+  <li>A first market where mistakes are costly and the physics is well understood (aerospace, energy equipment, industrial robots)</li>
+  <li>A clear answer to “how does the model know when it’s outside its training data, and what does it do then?”</li>
+</ul>
+
+<hr />
+
+<h2 id="why-i-care">Why I Care</h2>
+
+<p>I build reduced-order physical models (my Penn pump model matched 89% of measured resonance frequencies), I solve inverse problems for calibration in my thesis, and I work with fast numerical solvers. Bessemer’s own thinking, from its robotics predictions that world models “may be the shortcut” around expensive robot data to portfolio companies like Bedrock Robotics and ANYbotics that depend on simulation, made this the thesis I most wanted to debate.</p>
+
+<hr />
+
+<h2 id="conclusion">Conclusion</h2>
+
+<p>Both extremes need enormous amounts of data. The middle path builds in known physics and learns only the gap, so it delivers trusted results sooner. Over time it feeds a loop where AI helps discover the equations that improve the simulators. I’d bet on the companies that own the calibration between equations and reality.</p>
+
+<hr />
+
+<h2 id="references">References</h2>
+
+<ol>
+  <li><a href="https://dealroom.co/news/136129-general-intuition-raises-320m-series-a-at-2-3b-valuation/">General Intuition raises $320M Series A at $2.3B valuation - Dealroom</a></li>
+  <li><a href="https://news.crunchbase.com/venture/physical-ai-funding-startups-robotics-aerospace-h1-2026/">Physical AI funding, H1 2026 - Crunchbase News</a></li>
+  <li><a href="https://evertiq.com/news/2025-07-18-synopsys-completes-35-billion-acquisition-of-ansys">Synopsys completes $35 billion acquisition of Ansys - evertiq</a></li>
+  <li><a href="https://tech.eu/2026/06/08/physicsx-raises-300m-at-24bn-valuation/">PhysicsX raises $300M at $2.4bn valuation - tech.eu</a></li>
+  <li><a href="https://siliconangle.com/2026/09/08/antioch-raises-32m-to-move-robot-testing-into-simulation/">Antioch raises $32M to move robot testing into simulation - SiliconANGLE</a></li>
+  <li><a href="https://www.bvp.com/atlas/ai-infrastructure-roadmap-five-frontiers-for-2026">AI infrastructure roadmap: five frontiers for 2026 - Bessemer Venture Partners</a></li>
+  <li><a href="https://www.goodfire.com/blog/our-series-b">Our Series B - Goodfire</a></li>
+  <li><a href="https://www.goodfire.com/research/phylogeny-manifold">Finding the tree of life in Evo 2 - Goodfire Research</a></li>
+  <li><a href="https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key">Plato’s Key - Stanford Hazy Research</a></li>
+  <li><a href="https://arxiv.org/abs/2405.07987">The Platonic Representation Hypothesis - arXiv</a></li>
+</ol>
+
+<hr />
+
+<p><em>Last updated: December 2026</em></p>]]></content><author><name></name></author><category term="sample-posts" /><category term="investing-thesis" /><summary type="html"><![CDATA[Simulators that build in known physics and learn only what's missing]]></summary></entry><entry><title type="html">Compute Follows Power</title><link href="https://sarkarsrijon.github.io/blog/2026/compute-follows-power/" rel="alternate" type="text/html" title="Compute Follows Power" /><published>2026-11-30T12:00:00+00:00</published><updated>2026-11-30T12:00:00+00:00</updated><id>https://sarkarsrijon.github.io/blog/2026/compute-follows-power</id><content type="html" xml:base="https://sarkarsrijon.github.io/blog/2026/compute-follows-power/"><![CDATA[<p><em>Context: This is the third, backup thesis I prepared for the Bessemer Venture Partners analyst Superday in December 2026, alongside <a href="/blog/2026/virtual-measurement/">virtual measurement</a> and <a href="/blog/2026/physics-middle-path/">the physics middle path</a>. It picks up where <a href="/blog/2026/space/">my space post</a> left off: if orbit is a serious place for compute, it’s because power and cooling, not chips, have become the binding constraint.</em></p>
 
 <p><strong>Thesis:</strong> AI is limited less by chips than by how fast it can get electricity and cooling. So compute is moving to wherever power arrives fastest: smarter use of today’s grid, power generated on site, the open ocean, and eventually orbit. The near-term venture opportunity is the software and hardware that shorten time-to-power. The ocean and orbit are long-dated options.</p>
 
@@ -537,7 +711,7 @@ sequenceDiagram
 </code></pre></div></div>
 
 <div class="jekyll-diagrams diagrams mermaid">
-  <svg id="mermaid-1796537103379" width="100%" xmlns="http://www.w3.org/2000/svg" height="100%" style="max-width:450px;" viewBox="-50 -10 450 231"><style>#mermaid-1796537103379 .label{font-family:trebuchet ms,verdana,arial;color:#333}#mermaid-1796537103379 .node circle,#mermaid-1796537103379 .node ellipse,#mermaid-1796537103379 .node polygon,#mermaid-1796537103379 .node rect{fill:#ececff;stroke:#9370db;stroke-width:1px}#mermaid-1796537103379 .node.clickable{cursor:pointer}#mermaid-1796537103379 .arrowheadPath{fill:#333}#mermaid-1796537103379 .edgePath .path{stroke:#333;stroke-width:1.5px}#mermaid-1796537103379 .edgeLabel{background-color:#e8e8e8}#mermaid-1796537103379 .cluster rect{fill:#ffffde!important;stroke:#aa3!important;stroke-width:1px!important}#mermaid-1796537103379 .cluster text{fill:#333}#mermaid-1796537103379 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:trebuchet ms,verdana,arial;font-size:12px;background:#ffffde;border:1px solid #aa3;border-radius:2px;pointer-events:none;z-index:100}#mermaid-1796537103379 .actor{stroke:#ccf;fill:#ececff}#mermaid-1796537103379 text.actor{fill:#000;stroke:none}#mermaid-1796537103379 .actor-line{stroke:grey}#mermaid-1796537103379 .messageLine0{marker-end:"url(#arrowhead)"}#mermaid-1796537103379 .messageLine0,#mermaid-1796537103379 .messageLine1{stroke-width:1.5;stroke-dasharray:"2 2";stroke:#333}#mermaid-1796537103379 #arrowhead{fill:#333}#mermaid-1796537103379 #crosshead path{fill:#333!important;stroke:#333!important}#mermaid-1796537103379 .messageText{fill:#333;stroke:none}#mermaid-1796537103379 .labelBox{stroke:#ccf;fill:#ececff}#mermaid-1796537103379 .labelText,#mermaid-1796537103379 .loopText{fill:#000;stroke:none}#mermaid-1796537103379 .loopLine{stroke-width:2;stroke-dasharray:"2 2";marker-end:"url(#arrowhead)";stroke:#ccf}#mermaid-1796537103379 .note{stroke:#aa3;fill:#fff5ad}#mermaid-1796537103379 .noteText{fill:#000;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:14px}#mermaid-1796537103379 .section{stroke:none;opacity:.2}#mermaid-1796537103379 .section0{fill:rgba(102,102,255,.49)}#mermaid-1796537103379 .section2{fill:#fff400}#mermaid-1796537103379 .section1,#mermaid-1796537103379 .section3{fill:#fff;opacity:.2}#mermaid-1796537103379 .sectionTitle0,#mermaid-1796537103379 .sectionTitle1,#mermaid-1796537103379 .sectionTitle2,#mermaid-1796537103379 .sectionTitle3{fill:#333}#mermaid-1796537103379 .sectionTitle{text-anchor:start;font-size:11px;text-height:14px}#mermaid-1796537103379 .grid .tick{stroke:#d3d3d3;opacity:.3;shape-rendering:crispEdges}#mermaid-1796537103379 .grid path{stroke-width:0}#mermaid-1796537103379 .today{fill:none;stroke:red;stroke-width:2px}#mermaid-1796537103379 .task{stroke-width:2}#mermaid-1796537103379 .taskText{text-anchor:middle;font-size:11px}#mermaid-1796537103379 .taskTextOutsideRight{fill:#000;text-anchor:start;font-size:11px}#mermaid-1796537103379 .taskTextOutsideLeft{fill:#000;text-anchor:end;font-size:11px}#mermaid-1796537103379 .taskText0,#mermaid-1796537103379 .taskText1,#mermaid-1796537103379 .taskText2,#mermaid-1796537103379 .taskText3{fill:#fff}#mermaid-1796537103379 .task0,#mermaid-1796537103379 .task1,#mermaid-1796537103379 .task2,#mermaid-1796537103379 .task3{fill:#8a90dd;stroke:#534fbc}#mermaid-1796537103379 .taskTextOutside0,#mermaid-1796537103379 .taskTextOutside1,#mermaid-1796537103379 .taskTextOutside2,#mermaid-1796537103379 .taskTextOutside3{fill:#000}#mermaid-1796537103379 .active0,#mermaid-1796537103379 .active1,#mermaid-1796537103379 .active2,#mermaid-1796537103379 .active3{fill:#bfc7ff;stroke:#534fbc}#mermaid-1796537103379 .activeText0,#mermaid-1796537103379 .activeText1,#mermaid-1796537103379 .activeText2,#mermaid-1796537103379 .activeText3{fill:#000!important}#mermaid-1796537103379 .done0,#mermaid-1796537103379 .done1,#mermaid-1796537103379 .done2,#mermaid-1796537103379 .done3{stroke:grey;fill:#d3d3d3;stroke-width:2}#mermaid-1796537103379 .doneText0,#mermaid-1796537103379 .doneText1,#mermaid-1796537103379 .doneText2,#mermaid-1796537103379 .doneText3{fill:#000!important}#mermaid-1796537103379 .crit0,#mermaid-1796537103379 .crit1,#mermaid-1796537103379 .crit2,#mermaid-1796537103379 .crit3{stroke:#f88;fill:red;stroke-width:2}#mermaid-1796537103379 .activeCrit0,#mermaid-1796537103379 .activeCrit1,#mermaid-1796537103379 .activeCrit2,#mermaid-1796537103379 .activeCrit3{stroke:#f88;fill:#bfc7ff;stroke-width:2}#mermaid-1796537103379 .doneCrit0,#mermaid-1796537103379 .doneCrit1,#mermaid-1796537103379 .doneCrit2,#mermaid-1796537103379 .doneCrit3{stroke:#f88;fill:#d3d3d3;stroke-width:2;cursor:pointer;shape-rendering:crispEdges}#mermaid-1796537103379 .activeCritText0,#mermaid-1796537103379 .activeCritText1,#mermaid-1796537103379 .activeCritText2,#mermaid-1796537103379 .activeCritText3,#mermaid-1796537103379 .doneCritText0,#mermaid-1796537103379 .doneCritText1,#mermaid-1796537103379 .doneCritText2,#mermaid-1796537103379 .doneCritText3{fill:#000!important}#mermaid-1796537103379 .titleText{text-anchor:middle;font-size:18px;fill:#000}#mermaid-1796537103379 g.classGroup text{fill:#9370db;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:10px}#mermaid-1796537103379 g.classGroup rect{fill:#ececff;stroke:#9370db}#mermaid-1796537103379 g.classGroup line{stroke:#9370db;stroke-width:1}#mermaid-1796537103379 .classLabel .box{stroke:none;stroke-width:0;fill:#ececff;opacity:.5}#mermaid-1796537103379 .classLabel .label{fill:#9370db;font-size:10px}#mermaid-1796537103379 .relation{stroke:#9370db;stroke-width:1;fill:none}#mermaid-1796537103379 #compositionEnd,#mermaid-1796537103379 #compositionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796537103379 #aggregationEnd,#mermaid-1796537103379 #aggregationStart{fill:#ececff;stroke:#9370db;stroke-width:1}#mermaid-1796537103379 #dependencyEnd,#mermaid-1796537103379 #dependencyStart,#mermaid-1796537103379 #extensionEnd,#mermaid-1796537103379 #extensionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796537103379 .branch-label,#mermaid-1796537103379 .commit-id,#mermaid-1796537103379 .commit-msg{fill:#d3d3d3;color:#d3d3d3}</style><style>#mermaid-1796537103379 {
+  <svg id="mermaid-1796537126549" width="100%" xmlns="http://www.w3.org/2000/svg" height="100%" style="max-width:450px;" viewBox="-50 -10 450 231"><style>#mermaid-1796537126549 .label{font-family:trebuchet ms,verdana,arial;color:#333}#mermaid-1796537126549 .node circle,#mermaid-1796537126549 .node ellipse,#mermaid-1796537126549 .node polygon,#mermaid-1796537126549 .node rect{fill:#ececff;stroke:#9370db;stroke-width:1px}#mermaid-1796537126549 .node.clickable{cursor:pointer}#mermaid-1796537126549 .arrowheadPath{fill:#333}#mermaid-1796537126549 .edgePath .path{stroke:#333;stroke-width:1.5px}#mermaid-1796537126549 .edgeLabel{background-color:#e8e8e8}#mermaid-1796537126549 .cluster rect{fill:#ffffde!important;stroke:#aa3!important;stroke-width:1px!important}#mermaid-1796537126549 .cluster text{fill:#333}#mermaid-1796537126549 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:trebuchet ms,verdana,arial;font-size:12px;background:#ffffde;border:1px solid #aa3;border-radius:2px;pointer-events:none;z-index:100}#mermaid-1796537126549 .actor{stroke:#ccf;fill:#ececff}#mermaid-1796537126549 text.actor{fill:#000;stroke:none}#mermaid-1796537126549 .actor-line{stroke:grey}#mermaid-1796537126549 .messageLine0{marker-end:"url(#arrowhead)"}#mermaid-1796537126549 .messageLine0,#mermaid-1796537126549 .messageLine1{stroke-width:1.5;stroke-dasharray:"2 2";stroke:#333}#mermaid-1796537126549 #arrowhead{fill:#333}#mermaid-1796537126549 #crosshead path{fill:#333!important;stroke:#333!important}#mermaid-1796537126549 .messageText{fill:#333;stroke:none}#mermaid-1796537126549 .labelBox{stroke:#ccf;fill:#ececff}#mermaid-1796537126549 .labelText,#mermaid-1796537126549 .loopText{fill:#000;stroke:none}#mermaid-1796537126549 .loopLine{stroke-width:2;stroke-dasharray:"2 2";marker-end:"url(#arrowhead)";stroke:#ccf}#mermaid-1796537126549 .note{stroke:#aa3;fill:#fff5ad}#mermaid-1796537126549 .noteText{fill:#000;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:14px}#mermaid-1796537126549 .section{stroke:none;opacity:.2}#mermaid-1796537126549 .section0{fill:rgba(102,102,255,.49)}#mermaid-1796537126549 .section2{fill:#fff400}#mermaid-1796537126549 .section1,#mermaid-1796537126549 .section3{fill:#fff;opacity:.2}#mermaid-1796537126549 .sectionTitle0,#mermaid-1796537126549 .sectionTitle1,#mermaid-1796537126549 .sectionTitle2,#mermaid-1796537126549 .sectionTitle3{fill:#333}#mermaid-1796537126549 .sectionTitle{text-anchor:start;font-size:11px;text-height:14px}#mermaid-1796537126549 .grid .tick{stroke:#d3d3d3;opacity:.3;shape-rendering:crispEdges}#mermaid-1796537126549 .grid path{stroke-width:0}#mermaid-1796537126549 .today{fill:none;stroke:red;stroke-width:2px}#mermaid-1796537126549 .task{stroke-width:2}#mermaid-1796537126549 .taskText{text-anchor:middle;font-size:11px}#mermaid-1796537126549 .taskTextOutsideRight{fill:#000;text-anchor:start;font-size:11px}#mermaid-1796537126549 .taskTextOutsideLeft{fill:#000;text-anchor:end;font-size:11px}#mermaid-1796537126549 .taskText0,#mermaid-1796537126549 .taskText1,#mermaid-1796537126549 .taskText2,#mermaid-1796537126549 .taskText3{fill:#fff}#mermaid-1796537126549 .task0,#mermaid-1796537126549 .task1,#mermaid-1796537126549 .task2,#mermaid-1796537126549 .task3{fill:#8a90dd;stroke:#534fbc}#mermaid-1796537126549 .taskTextOutside0,#mermaid-1796537126549 .taskTextOutside1,#mermaid-1796537126549 .taskTextOutside2,#mermaid-1796537126549 .taskTextOutside3{fill:#000}#mermaid-1796537126549 .active0,#mermaid-1796537126549 .active1,#mermaid-1796537126549 .active2,#mermaid-1796537126549 .active3{fill:#bfc7ff;stroke:#534fbc}#mermaid-1796537126549 .activeText0,#mermaid-1796537126549 .activeText1,#mermaid-1796537126549 .activeText2,#mermaid-1796537126549 .activeText3{fill:#000!important}#mermaid-1796537126549 .done0,#mermaid-1796537126549 .done1,#mermaid-1796537126549 .done2,#mermaid-1796537126549 .done3{stroke:grey;fill:#d3d3d3;stroke-width:2}#mermaid-1796537126549 .doneText0,#mermaid-1796537126549 .doneText1,#mermaid-1796537126549 .doneText2,#mermaid-1796537126549 .doneText3{fill:#000!important}#mermaid-1796537126549 .crit0,#mermaid-1796537126549 .crit1,#mermaid-1796537126549 .crit2,#mermaid-1796537126549 .crit3{stroke:#f88;fill:red;stroke-width:2}#mermaid-1796537126549 .activeCrit0,#mermaid-1796537126549 .activeCrit1,#mermaid-1796537126549 .activeCrit2,#mermaid-1796537126549 .activeCrit3{stroke:#f88;fill:#bfc7ff;stroke-width:2}#mermaid-1796537126549 .doneCrit0,#mermaid-1796537126549 .doneCrit1,#mermaid-1796537126549 .doneCrit2,#mermaid-1796537126549 .doneCrit3{stroke:#f88;fill:#d3d3d3;stroke-width:2;cursor:pointer;shape-rendering:crispEdges}#mermaid-1796537126549 .activeCritText0,#mermaid-1796537126549 .activeCritText1,#mermaid-1796537126549 .activeCritText2,#mermaid-1796537126549 .activeCritText3,#mermaid-1796537126549 .doneCritText0,#mermaid-1796537126549 .doneCritText1,#mermaid-1796537126549 .doneCritText2,#mermaid-1796537126549 .doneCritText3{fill:#000!important}#mermaid-1796537126549 .titleText{text-anchor:middle;font-size:18px;fill:#000}#mermaid-1796537126549 g.classGroup text{fill:#9370db;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:10px}#mermaid-1796537126549 g.classGroup rect{fill:#ececff;stroke:#9370db}#mermaid-1796537126549 g.classGroup line{stroke:#9370db;stroke-width:1}#mermaid-1796537126549 .classLabel .box{stroke:none;stroke-width:0;fill:#ececff;opacity:.5}#mermaid-1796537126549 .classLabel .label{fill:#9370db;font-size:10px}#mermaid-1796537126549 .relation{stroke:#9370db;stroke-width:1;fill:none}#mermaid-1796537126549 #compositionEnd,#mermaid-1796537126549 #compositionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796537126549 #aggregationEnd,#mermaid-1796537126549 #aggregationStart{fill:#ececff;stroke:#9370db;stroke-width:1}#mermaid-1796537126549 #dependencyEnd,#mermaid-1796537126549 #dependencyStart,#mermaid-1796537126549 #extensionEnd,#mermaid-1796537126549 #extensionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796537126549 .branch-label,#mermaid-1796537126549 .commit-id,#mermaid-1796537126549 .commit-msg{fill:#d3d3d3;color:#d3d3d3}</style><style>#mermaid-1796537126549 {
     color: rgb(0, 0, 0);
     font: normal normal 400 normal 16px / normal "Times New Roman";
   }</style><g></g><g><line id="actor0" x1="75" y1="5" x2="75" y2="220" class="actor-line" stroke-width="0.5px" stroke="#999"></line><rect x="0" y="0" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="75" y="32.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="75" dy="0">John</tspan></text></g><g><line id="actor1" x1="275" y1="5" x2="275" y2="220" class="actor-line" stroke-width="0.5px" stroke="#999"></line><rect x="200" y="0" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="275" y="32.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="275" dy="0">Alice</tspan></text></g><defs><marker id="arrowhead" refX="5" refY="2" markerWidth="6" markerHeight="4" orient="auto"><path d="M 0,0 V 4 L6,2 Z"></path></marker></defs><defs><marker id="crosshead" markerWidth="15" markerHeight="8" orient="auto" refX="16" refY="4"><path fill="black" stroke="#000000" stroke-width="1px" d="M 9,2 V 6 L16,4 Z" style="stroke-dasharray: 0, 0;"></path><path fill="none" stroke="#000000" stroke-width="1px" d="M 0,1 L 6,7 M 6,1 L 0,7" style="stroke-dasharray: 0, 0;"></path></marker></defs><g><text x="175" y="93" class="messageText" style="text-anchor: middle;">Hello John, how are you?</text><line x1="275" y1="100" x2="75" y2="100" class="messageLine0" stroke-width="2" stroke="black" marker-end="url(#arrowhead)" style="fill: none;"></line></g><g><text x="175" y="128" class="messageText" style="text-anchor: middle;">Great!</text><line x1="75" y1="135" x2="275" y2="135" class="messageLine1" stroke-width="2" stroke="black" marker-end="url(#arrowhead)" style="stroke-dasharray: 3, 3; fill: none;"></line></g><g><rect x="0" y="155" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="75" y="187.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="75" dy="0">John</tspan></text></g><g><rect x="200" y="155" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="275" y="187.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="275" dy="0">Alice</tspan></text></g></svg>
@@ -829,36 +1003,4 @@ This line is part of the same quote.</p>
 <p>This line is separated from the one above by two newlines, so it will be a <em>separate paragraph</em>.</p>
 
 <p>This line is also a separate paragraph, but…
-This line is only separated by a single newline, so it’s a separate line in the <em>same paragraph</em>.</p>]]></content><author><name>Albert Einstein</name></author><summary type="html"><![CDATA[an example of a distill-style blog post and main elements]]></summary></entry><entry><title type="html">a post with github metadata</title><link href="https://sarkarsrijon.github.io/blog/2020/github-metadata/" rel="alternate" type="text/html" title="a post with github metadata" /><published>2020-09-28T21:01:00+00:00</published><updated>2020-09-28T21:01:00+00:00</updated><id>https://sarkarsrijon.github.io/blog/2020/github-metadata</id><content type="html" xml:base="https://sarkarsrijon.github.io/blog/2020/github-metadata/"><![CDATA[<p>A sample blog page that demonstrates the accessing of github meta data.</p>
-
-<h2 id="what-does-github-metadata-do">What does Github-MetaData do?</h2>
-<ul>
-  <li>Propagates the site.github namespace with repository metadata</li>
-  <li>Setting site variables :
-    <ul>
-      <li>site.title</li>
-      <li>site.description</li>
-      <li>site.url</li>
-      <li>site.baseurl</li>
-    </ul>
-  </li>
-  <li>Accessing the metadata - duh.</li>
-  <li>Generating edittable links.</li>
-</ul>
-
-<h2 id="additional-reading">Additional Reading</h2>
-<ul>
-  <li>If you’re recieving incorrect/missing data, you may need to perform a Github API<a href="https://github.com/jekyll/github-metadata/blob/master/docs/authentication.md"> authentication</a>.</li>
-  <li>Go through this <a href="https://jekyll.github.io/github-metadata/">README</a> for more details on the topic.</li>
-  <li><a href="https://github.com/jekyll/github-metadata/blob/master/docs/site.github.md">This page</a> highlights all the feilds you can access with github-metadata.
-<br /></li>
-</ul>
-
-<h2 id="example-metadata">Example MetaData</h2>
-<ul>
-  <li>Host Name :</li>
-  <li>URL :</li>
-  <li>BaseURL :</li>
-  <li>Archived :</li>
-  <li>Contributors :</li>
-</ul>]]></content><author><name></name></author><category term="sample-posts" /><category term="external-services" /><summary type="html"><![CDATA[a quick run down on accessing github metadata.]]></summary></entry></feed>
+This line is only separated by a single newline, so it’s a separate line in the <em>same paragraph</em>.</p>]]></content><author><name>Albert Einstein</name></author><summary type="html"><![CDATA[an example of a distill-style blog post and main elements]]></summary></entry></feed>

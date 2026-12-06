@@ -8,7 +8,7 @@ categories: sample-posts
 related_posts: false
 ---
 
-_Context: this is one of three investment theses I prepared for the Bessemer Venture Partners analyst Superday in December 2026. The other two are [virtual measurement](/blog/2026/virtual-measurement/) and [compute follows power](/blog/2026/compute-follows-power/). This one is the most personal: it is roughly the commercial version of the research I do on reduced-order physical models and inverse problems._
+_Context: This is one of three investment theses I prepared for the Bessemer Venture Partners analyst Superday in December 2026. The other two are [virtual measurement](/blog/2026/virtual-measurement/) and [compute follows power](/blog/2026/compute-follows-power/). This one is the most personal: it is roughly the commercial version of the research I do on reduced-order physical models and inverse problems._
 
 **Thesis:** today's AI sits at two data-hungry extremes. At one end, language models learn by predicting the next token from trillions of words. At the other, world models try to learn how the physical world behaves from endless video, including video games. In between is a faster, cheaper path: simulators that build in the physics we already know and learn only what's missing. They need far less data, are useful today, and can be trusted where mistakes are expensive.
 

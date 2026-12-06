@@ -8,7 +8,7 @@ categories: sample-posts
 related_posts: false
 ---
 
-_Context: this is the third, backup thesis I prepared for the Bessemer Venture Partners analyst Superday in December 2026, alongside [virtual measurement](/blog/2026/virtual-measurement/) and [the physics middle path](/blog/2026/physics-middle-path/). It picks up where [my space post](/blog/2026/space/) left off: if orbit is a serious place for compute, it's because power and cooling, not chips, have become the binding constraint._
+_Context: This is the third, backup thesis I prepared for the Bessemer Venture Partners analyst Superday in December 2026, alongside [virtual measurement](/blog/2026/virtual-measurement/) and [the physics middle path](/blog/2026/physics-middle-path/). It picks up where [my space post](/blog/2026/space/) left off: if orbit is a serious place for compute, it's because power and cooling, not chips, have become the binding constraint._
 
 **Thesis:** AI is limited less by chips than by how fast it can get electricity and cooling. So compute is moving to wherever power arrives fastest: smarter use of today's grid, power generated on site, the open ocean, and eventually orbit. The near-term venture opportunity is the software and hardware that shorten time-to-power. The ocean and orbit are long-dated options.
 

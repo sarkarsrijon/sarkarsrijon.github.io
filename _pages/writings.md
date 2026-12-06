@@ -1,10 +1,10 @@
 ---
 layout: page
-permalink: /blog/tag/investing-thesis/
-title: writings
+permalink: /writing/
+title: writing
 description:
+nav: true
 nav_order: 9
-nav: false
 ---
 
 <style>

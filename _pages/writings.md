@@ -26,11 +26,11 @@ nav_order: 9
 }
 .writings-list li:last-child { border-bottom: none; }
 .writings-list a {
-  color: var(--global-text-color);
+  color: var(--global-theme-color);
   text-decoration: none;
 }
 .writings-list a:hover {
-  color: var(--global-theme-color);
+  color: var(--global-hover-color, var(--global-theme-color));
   text-decoration: underline;
 }
 </style>

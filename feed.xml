@@ -1,5 +1,163 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sarkarsrijon.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sarkarsrijon.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-06T06:04:06+00:00</updated><id>https://sarkarsrijon.github.io/feed.xml</id><title type="html">blank</title><subtitle>A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
-</subtitle><entry><title type="html">Space &amp;amp; Aerospace Tech Are No Longer Optional</title><link href="https://sarkarsrijon.github.io/blog/2026/space/" rel="alternate" type="text/html" title="Space &amp;amp; Aerospace Tech Are No Longer Optional" /><published>2026-01-03T17:30:00+00:00</published><updated>2026-01-03T17:30:00+00:00</updated><id>https://sarkarsrijon.github.io/blog/2026/space</id><content type="html" xml:base="https://sarkarsrijon.github.io/blog/2026/space/"><![CDATA[<p>For decades, space was treated as a niche domain, scientific and strategically important, but economically peripheral. That regime is over. As we see falling launch costs, new industrial capabilities, AI-driven demand for compute, and breakthroughs in microgravity manufacturing, we observe the real-time transformation in the realm of space tech. Firms that understand this shift early, such as Lux, Atlas, and a handful of others, are going to define the next 50 years of industrial and scientific progress. This piece outlines the emerging logic of space as a critical technology domain, the companies building it, and the gaps and governance challenges that must be addressed.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sarkarsrijon.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sarkarsrijon.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-06T06:04:48+00:00</updated><id>https://sarkarsrijon.github.io/feed.xml</id><title type="html">blank</title><subtitle>A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+</subtitle><entry><title type="html">Compute Follows Power</title><link href="https://sarkarsrijon.github.io/blog/2026/compute-follows-power/" rel="alternate" type="text/html" title="Compute Follows Power" /><published>2026-11-30T12:00:00+00:00</published><updated>2026-11-30T12:00:00+00:00</updated><id>https://sarkarsrijon.github.io/blog/2026/compute-follows-power</id><content type="html" xml:base="https://sarkarsrijon.github.io/blog/2026/compute-follows-power/"><![CDATA[<p><em>Context: This is the third, backup thesis I prepared for the Bessemer Venture Partners analyst Superday in December 2026, alongside <a href="/blog/2026/virtual-measurement/">virtual measurement</a> and <a href="/blog/2026/physics-middle-path/">the physics middle path</a>. It picks up where <a href="/blog/2026/space/">my space post</a> left off: if orbit is a serious place for compute, it’s because power and cooling, not chips, have become the binding constraint.</em></p>
+
+<p><strong>Thesis:</strong> AI is limited less by chips than by how fast it can get electricity and cooling. So compute is moving to wherever power arrives fastest: smarter use of today’s grid, power generated on site, the open ocean, and eventually orbit. The near-term venture opportunity is the software and hardware that shorten time-to-power. The ocean and orbit are long-dated options.</p>
+
+<hr />
+
+<h2 id="1-the-problem">1. The Problem</h2>
+
+<ul>
+  <li><strong>Building is fast; connecting is slow.</strong> A data center takes 12–18 months to build, but a grid connection can take 5–7 years. Of 190 GW of announced hyperscale capacity, only about 12 GW is operating <a href="#references">[1]</a>.</li>
+  <li><strong>The queue is huge.</strong> About 2,061 GW of projects were waiting in US connection queues at the end of 2025. The median wait is more than 5 years, and only about 13% of past requests were ever built <a href="#references">[2]</a>.</li>
+  <li><strong>Equipment is scarce.</strong> The US faced roughly a 30% shortfall of power transformers in 2025, with lead times of up to five years <a href="#references">[3]</a>.</li>
+  <li><strong>Equipment is going obsolete.</strong> Rack power has risen from 20–40 kW in the cloud era to 500–600 kW in some AI clusters, with NVIDIA targeting 1 MW, so legacy power gear doesn’t fit <a href="#references">[1]</a>.</li>
+</ul>
+
+<hr />
+
+<h2 id="2-why-now-attention-is-trickling-in">2. Why Now: Attention Is Trickling In</h2>
+
+<ul>
+  <li><strong>On-site power is mainstream.</strong> Bloom Energy’s fuel cells sit at the data center and bypass the grid. Oracle expanded its deal with Bloom to up to 2.8 GW, and Bloom became the largest holding of Leopold Aschenbrenner’s Situational Awareness fund <a href="#references">[4]</a>.</li>
+  <li><strong>The ocean.</strong> Panthalassa builds floating nodes that turn wave motion into electricity and run AI chips on board, cooled by seawater and linked to shore by satellite. It raised a $140M Series B led by Peter Thiel, with pilot nodes planned in the North Pacific <a href="#references">[5]</a>.</li>
+  <li><strong>Orbit.</strong> In space, sunlight is nearly constant and heat can be radiated away.
+    <ul>
+      <li>Starcloud launched an NVIDIA H100 to orbit in November 2025 and trained a small model there. It has since raised at a $2.3B valuation <a href="#references">[6]</a>.</li>
+      <li>Google’s Project Suncatcher studies clusters of solar-powered satellites carrying its TPU chips; the chips survived roughly 3x the expected five-year radiation dose <a href="#references">[7]</a>.</li>
+    </ul>
+  </li>
+</ul>
+
+<hr />
+
+<h2 id="3-the-solution-four-layers-from-near-term-to-long-dated">3. The Solution: Four Layers, From Near-Term to Long-Dated</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Layer</th>
+      <th>What it fixes</th>
+      <th>Examples</th>
+      <th>Timing</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Grid software</td>
+      <td>Simulates grid connections in minutes instead of years of study backlog</td>
+      <td>ThinkLabs AI, Piq Energy</td>
+      <td>Now</td>
+    </tr>
+    <tr>
+      <td>More from existing lines</td>
+      <td>Sensors and weather models let lines carry 10–40% more. One utility cut congestion costs by about $60M a year with a system costing under $1M <a href="#references">[8]</a></td>
+      <td>LineVision, Heimdall Power</td>
+      <td>Now</td>
+    </tr>
+    <tr>
+      <td>New power hardware and supply</td>
+      <td>Solid-state transformers replace scarce iron-core units; geothermal and fuel cells add firm power on site</td>
+      <td>Heron Power, DG Matrix, Fervo, Bloom Energy</td>
+      <td>Now to 3 years</td>
+    </tr>
+    <tr>
+      <td>New locations</td>
+      <td>Wave power and seawater cooling at sea; solar power and radiative cooling in orbit</td>
+      <td>Panthalassa, Starcloud, Google Suncatcher, Aetherflux</td>
+      <td>2027 onward</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The near-term winners shorten <em>time-to-power</em> at specific sites. That’s also why software that finds hidden grid capacity, or lets a data center flex its load in exchange for a faster connection, is so interesting right now.</p>
+
+<hr />
+
+<h2 id="4-my-premises">4. My Premises</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Premise</th>
+      <th>My weight</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>AI compute demand keeps compounding for 5+ years</td>
+      <td>80%</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Grid connections and transformer supply can’t catch up within 5 years</td>
+      <td>75%</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Power arriving on site, or compute moving to the power, becomes standard for new AI sites</td>
+      <td>60%</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Orbit and ocean become cost-competitive only after launch and marine costs fall sharply</td>
+      <td>70%</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Conclusion:</strong> startups that shorten time-to-power capture outsized value now. The ocean and orbit are long-dated options.</p>
+
+<hr />
+
+<h2 id="5-risks-what-would-make-me-wrong">5. Risks: What Would Make Me Wrong</h2>
+
+<ul>
+  <li><strong>Overbuild.</strong> Some analysts argue utilities are planning about twice the capacity needed by 2030. My response: even if total supply is overbuilt, time-to-power at specific sites is still the bottleneck.</li>
+  <li><strong>Faster grids.</strong> Permitting reform and interconnection fixes could arrive sooner than expected.</li>
+  <li><strong>Efficiency.</strong> Chips could become efficient enough to slow power-demand growth.</li>
+  <li><strong>Orbit economics.</strong> Starcloud’s CEO says cost parity needs launches around $500/kg. Heat rejection at megawatt scale has never been done in orbit, radiation wears chips, and broken hardware can’t be repaired.</li>
+  <li><strong>Ocean risk.</strong> Corrosion, storms and marine growth, and no commercial fleet is proven yet.</li>
+</ul>
+
+<hr />
+
+<h2 id="6-a-lesson-from-the-cost-curve">6. A Lesson From the Cost Curve</h2>
+
+<p>When I think about power hardware, I keep coming back to Tesla in 2006. Snapshot metrics (negative gross margin, capital intensity, unproven demand) would have made it an easy pass. What those metrics missed was the cost curve: lithium-ion battery pack prices fell from over $1,000/kWh around 2010 to about $108/kWh in 2025. For hardware riding a cost curve, the right question isn’t where the margin is today, but where it’s heading.</p>
+
+<hr />
+
+<h2 id="why-i-care">Why I Care</h2>
+
+<p>Grid power-flow is solved with the same large sparse solvers I used in my NSF REU, and grid state estimation is an inverse problem like the one in my thesis. AI for science, my own field, is limited by this same compute and power.</p>
+
+<hr />
+
+<h2 id="conclusion">Conclusion</h2>
+
+<p>Chips get the headlines, but electrons and heat decide where AI actually runs. The next few years belong to whoever shortens the path from “data center built” to “data center powered”: grid software, power electronics, and on-site generation. The ocean and orbit are where that same logic leads once the cost curves cooperate.</p>
+
+<hr />
+
+<h2 id="references">References</h2>
+
+<ol>
+  <li><a href="https://www.bvp.com/atlas/roadmap-the-ai-data-center-stack">Roadmap: The AI data center stack - Bessemer Venture Partners</a></li>
+  <li><a href="https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst">Backlog of power plants seeking transmission grid connection - Berkeley Lab</a></li>
+  <li><a href="https://www.woodmac.com/press-releases/power-transformers-and-distribution-transformers-will-face-supply-deficits-of-30-and-10-in-2025">Power transformers will face supply deficits of 30% in 2025 - Wood Mackenzie</a></li>
+  <li><a href="https://fortune.com/2026/03/05/leopold-aschenbrenner-ai-hedge-fund-superintelligence-agi-power-companies-crypto-miners/">Leopold Aschenbrenner’s AI hedge fund and power companies - Fortune</a></li>
+  <li><a href="https://www.waterpowermagazine.com/news/panthalassa-secures-140m-for-wave-powered-ai-systems/">Panthalassa secures $140M for wave-powered AI systems - Water Power Magazine</a></li>
+  <li><a href="https://techcrunch.com/2026/08/21/starcloud-raises-200-million-for-orbital-data-centers-as-launch-options-dry-up/">Starcloud raises funding for orbital data centers - TechCrunch</a></li>
+  <li><a href="https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/">Exploring a space-based, scalable AI infrastructure system design - Google Research</a></li>
+  <li><a href="https://acore.org/wp-content/uploads/2026/07/AAR-and-DLR-Report.pdf">Advanced transmission technologies and dynamic line ratings report - ACORE</a></li>
+</ol>
+
+<hr />
+
+<p><em>Last updated: December 2026</em></p>]]></content><author><name></name></author><category term="sample-posts" /><category term="investing-thesis" /><summary type="html"><![CDATA[AI is moving to wherever electricity and cooling arrive fastest]]></summary></entry><entry><title type="html">Space &amp;amp; Aerospace Tech Are No Longer Optional</title><link href="https://sarkarsrijon.github.io/blog/2026/space/" rel="alternate" type="text/html" title="Space &amp;amp; Aerospace Tech Are No Longer Optional" /><published>2026-01-03T17:30:00+00:00</published><updated>2026-01-03T17:30:00+00:00</updated><id>https://sarkarsrijon.github.io/blog/2026/space</id><content type="html" xml:base="https://sarkarsrijon.github.io/blog/2026/space/"><![CDATA[<p>For decades, space was treated as a niche domain, scientific and strategically important, but economically peripheral. That regime is over. As we see falling launch costs, new industrial capabilities, AI-driven demand for compute, and breakthroughs in microgravity manufacturing, we observe the real-time transformation in the realm of space tech. Firms that understand this shift early, such as Lux, Atlas, and a handful of others, are going to define the next 50 years of industrial and scientific progress. This piece outlines the emerging logic of space as a critical technology domain, the companies building it, and the gaps and governance challenges that must be addressed.</p>
 
 <hr />
 
@@ -379,7 +537,7 @@ sequenceDiagram
 </code></pre></div></div>
 
 <div class="jekyll-diagrams diagrams mermaid">
-  <svg id="mermaid-1796537047607" width="100%" xmlns="http://www.w3.org/2000/svg" height="100%" style="max-width:450px;" viewBox="-50 -10 450 231"><style>#mermaid-1796537047607 .label{font-family:trebuchet ms,verdana,arial;color:#333}#mermaid-1796537047607 .node circle,#mermaid-1796537047607 .node ellipse,#mermaid-1796537047607 .node polygon,#mermaid-1796537047607 .node rect{fill:#ececff;stroke:#9370db;stroke-width:1px}#mermaid-1796537047607 .node.clickable{cursor:pointer}#mermaid-1796537047607 .arrowheadPath{fill:#333}#mermaid-1796537047607 .edgePath .path{stroke:#333;stroke-width:1.5px}#mermaid-1796537047607 .edgeLabel{background-color:#e8e8e8}#mermaid-1796537047607 .cluster rect{fill:#ffffde!important;stroke:#aa3!important;stroke-width:1px!important}#mermaid-1796537047607 .cluster text{fill:#333}#mermaid-1796537047607 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:trebuchet ms,verdana,arial;font-size:12px;background:#ffffde;border:1px solid #aa3;border-radius:2px;pointer-events:none;z-index:100}#mermaid-1796537047607 .actor{stroke:#ccf;fill:#ececff}#mermaid-1796537047607 text.actor{fill:#000;stroke:none}#mermaid-1796537047607 .actor-line{stroke:grey}#mermaid-1796537047607 .messageLine0{marker-end:"url(#arrowhead)"}#mermaid-1796537047607 .messageLine0,#mermaid-1796537047607 .messageLine1{stroke-width:1.5;stroke-dasharray:"2 2";stroke:#333}#mermaid-1796537047607 #arrowhead{fill:#333}#mermaid-1796537047607 #crosshead path{fill:#333!important;stroke:#333!important}#mermaid-1796537047607 .messageText{fill:#333;stroke:none}#mermaid-1796537047607 .labelBox{stroke:#ccf;fill:#ececff}#mermaid-1796537047607 .labelText,#mermaid-1796537047607 .loopText{fill:#000;stroke:none}#mermaid-1796537047607 .loopLine{stroke-width:2;stroke-dasharray:"2 2";marker-end:"url(#arrowhead)";stroke:#ccf}#mermaid-1796537047607 .note{stroke:#aa3;fill:#fff5ad}#mermaid-1796537047607 .noteText{fill:#000;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:14px}#mermaid-1796537047607 .section{stroke:none;opacity:.2}#mermaid-1796537047607 .section0{fill:rgba(102,102,255,.49)}#mermaid-1796537047607 .section2{fill:#fff400}#mermaid-1796537047607 .section1,#mermaid-1796537047607 .section3{fill:#fff;opacity:.2}#mermaid-1796537047607 .sectionTitle0,#mermaid-1796537047607 .sectionTitle1,#mermaid-1796537047607 .sectionTitle2,#mermaid-1796537047607 .sectionTitle3{fill:#333}#mermaid-1796537047607 .sectionTitle{text-anchor:start;font-size:11px;text-height:14px}#mermaid-1796537047607 .grid .tick{stroke:#d3d3d3;opacity:.3;shape-rendering:crispEdges}#mermaid-1796537047607 .grid path{stroke-width:0}#mermaid-1796537047607 .today{fill:none;stroke:red;stroke-width:2px}#mermaid-1796537047607 .task{stroke-width:2}#mermaid-1796537047607 .taskText{text-anchor:middle;font-size:11px}#mermaid-1796537047607 .taskTextOutsideRight{fill:#000;text-anchor:start;font-size:11px}#mermaid-1796537047607 .taskTextOutsideLeft{fill:#000;text-anchor:end;font-size:11px}#mermaid-1796537047607 .taskText0,#mermaid-1796537047607 .taskText1,#mermaid-1796537047607 .taskText2,#mermaid-1796537047607 .taskText3{fill:#fff}#mermaid-1796537047607 .task0,#mermaid-1796537047607 .task1,#mermaid-1796537047607 .task2,#mermaid-1796537047607 .task3{fill:#8a90dd;stroke:#534fbc}#mermaid-1796537047607 .taskTextOutside0,#mermaid-1796537047607 .taskTextOutside1,#mermaid-1796537047607 .taskTextOutside2,#mermaid-1796537047607 .taskTextOutside3{fill:#000}#mermaid-1796537047607 .active0,#mermaid-1796537047607 .active1,#mermaid-1796537047607 .active2,#mermaid-1796537047607 .active3{fill:#bfc7ff;stroke:#534fbc}#mermaid-1796537047607 .activeText0,#mermaid-1796537047607 .activeText1,#mermaid-1796537047607 .activeText2,#mermaid-1796537047607 .activeText3{fill:#000!important}#mermaid-1796537047607 .done0,#mermaid-1796537047607 .done1,#mermaid-1796537047607 .done2,#mermaid-1796537047607 .done3{stroke:grey;fill:#d3d3d3;stroke-width:2}#mermaid-1796537047607 .doneText0,#mermaid-1796537047607 .doneText1,#mermaid-1796537047607 .doneText2,#mermaid-1796537047607 .doneText3{fill:#000!important}#mermaid-1796537047607 .crit0,#mermaid-1796537047607 .crit1,#mermaid-1796537047607 .crit2,#mermaid-1796537047607 .crit3{stroke:#f88;fill:red;stroke-width:2}#mermaid-1796537047607 .activeCrit0,#mermaid-1796537047607 .activeCrit1,#mermaid-1796537047607 .activeCrit2,#mermaid-1796537047607 .activeCrit3{stroke:#f88;fill:#bfc7ff;stroke-width:2}#mermaid-1796537047607 .doneCrit0,#mermaid-1796537047607 .doneCrit1,#mermaid-1796537047607 .doneCrit2,#mermaid-1796537047607 .doneCrit3{stroke:#f88;fill:#d3d3d3;stroke-width:2;cursor:pointer;shape-rendering:crispEdges}#mermaid-1796537047607 .activeCritText0,#mermaid-1796537047607 .activeCritText1,#mermaid-1796537047607 .activeCritText2,#mermaid-1796537047607 .activeCritText3,#mermaid-1796537047607 .doneCritText0,#mermaid-1796537047607 .doneCritText1,#mermaid-1796537047607 .doneCritText2,#mermaid-1796537047607 .doneCritText3{fill:#000!important}#mermaid-1796537047607 .titleText{text-anchor:middle;font-size:18px;fill:#000}#mermaid-1796537047607 g.classGroup text{fill:#9370db;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:10px}#mermaid-1796537047607 g.classGroup rect{fill:#ececff;stroke:#9370db}#mermaid-1796537047607 g.classGroup line{stroke:#9370db;stroke-width:1}#mermaid-1796537047607 .classLabel .box{stroke:none;stroke-width:0;fill:#ececff;opacity:.5}#mermaid-1796537047607 .classLabel .label{fill:#9370db;font-size:10px}#mermaid-1796537047607 .relation{stroke:#9370db;stroke-width:1;fill:none}#mermaid-1796537047607 #compositionEnd,#mermaid-1796537047607 #compositionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796537047607 #aggregationEnd,#mermaid-1796537047607 #aggregationStart{fill:#ececff;stroke:#9370db;stroke-width:1}#mermaid-1796537047607 #dependencyEnd,#mermaid-1796537047607 #dependencyStart,#mermaid-1796537047607 #extensionEnd,#mermaid-1796537047607 #extensionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796537047607 .branch-label,#mermaid-1796537047607 .commit-id,#mermaid-1796537047607 .commit-msg{fill:#d3d3d3;color:#d3d3d3}</style><style>#mermaid-1796537047607 {
+  <svg id="mermaid-1796537091404" width="100%" xmlns="http://www.w3.org/2000/svg" height="100%" style="max-width:450px;" viewBox="-50 -10 450 231"><style>#mermaid-1796537091404 .label{font-family:trebuchet ms,verdana,arial;color:#333}#mermaid-1796537091404 .node circle,#mermaid-1796537091404 .node ellipse,#mermaid-1796537091404 .node polygon,#mermaid-1796537091404 .node rect{fill:#ececff;stroke:#9370db;stroke-width:1px}#mermaid-1796537091404 .node.clickable{cursor:pointer}#mermaid-1796537091404 .arrowheadPath{fill:#333}#mermaid-1796537091404 .edgePath .path{stroke:#333;stroke-width:1.5px}#mermaid-1796537091404 .edgeLabel{background-color:#e8e8e8}#mermaid-1796537091404 .cluster rect{fill:#ffffde!important;stroke:#aa3!important;stroke-width:1px!important}#mermaid-1796537091404 .cluster text{fill:#333}#mermaid-1796537091404 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:trebuchet ms,verdana,arial;font-size:12px;background:#ffffde;border:1px solid #aa3;border-radius:2px;pointer-events:none;z-index:100}#mermaid-1796537091404 .actor{stroke:#ccf;fill:#ececff}#mermaid-1796537091404 text.actor{fill:#000;stroke:none}#mermaid-1796537091404 .actor-line{stroke:grey}#mermaid-1796537091404 .messageLine0{marker-end:"url(#arrowhead)"}#mermaid-1796537091404 .messageLine0,#mermaid-1796537091404 .messageLine1{stroke-width:1.5;stroke-dasharray:"2 2";stroke:#333}#mermaid-1796537091404 #arrowhead{fill:#333}#mermaid-1796537091404 #crosshead path{fill:#333!important;stroke:#333!important}#mermaid-1796537091404 .messageText{fill:#333;stroke:none}#mermaid-1796537091404 .labelBox{stroke:#ccf;fill:#ececff}#mermaid-1796537091404 .labelText,#mermaid-1796537091404 .loopText{fill:#000;stroke:none}#mermaid-1796537091404 .loopLine{stroke-width:2;stroke-dasharray:"2 2";marker-end:"url(#arrowhead)";stroke:#ccf}#mermaid-1796537091404 .note{stroke:#aa3;fill:#fff5ad}#mermaid-1796537091404 .noteText{fill:#000;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:14px}#mermaid-1796537091404 .section{stroke:none;opacity:.2}#mermaid-1796537091404 .section0{fill:rgba(102,102,255,.49)}#mermaid-1796537091404 .section2{fill:#fff400}#mermaid-1796537091404 .section1,#mermaid-1796537091404 .section3{fill:#fff;opacity:.2}#mermaid-1796537091404 .sectionTitle0,#mermaid-1796537091404 .sectionTitle1,#mermaid-1796537091404 .sectionTitle2,#mermaid-1796537091404 .sectionTitle3{fill:#333}#mermaid-1796537091404 .sectionTitle{text-anchor:start;font-size:11px;text-height:14px}#mermaid-1796537091404 .grid .tick{stroke:#d3d3d3;opacity:.3;shape-rendering:crispEdges}#mermaid-1796537091404 .grid path{stroke-width:0}#mermaid-1796537091404 .today{fill:none;stroke:red;stroke-width:2px}#mermaid-1796537091404 .task{stroke-width:2}#mermaid-1796537091404 .taskText{text-anchor:middle;font-size:11px}#mermaid-1796537091404 .taskTextOutsideRight{fill:#000;text-anchor:start;font-size:11px}#mermaid-1796537091404 .taskTextOutsideLeft{fill:#000;text-anchor:end;font-size:11px}#mermaid-1796537091404 .taskText0,#mermaid-1796537091404 .taskText1,#mermaid-1796537091404 .taskText2,#mermaid-1796537091404 .taskText3{fill:#fff}#mermaid-1796537091404 .task0,#mermaid-1796537091404 .task1,#mermaid-1796537091404 .task2,#mermaid-1796537091404 .task3{fill:#8a90dd;stroke:#534fbc}#mermaid-1796537091404 .taskTextOutside0,#mermaid-1796537091404 .taskTextOutside1,#mermaid-1796537091404 .taskTextOutside2,#mermaid-1796537091404 .taskTextOutside3{fill:#000}#mermaid-1796537091404 .active0,#mermaid-1796537091404 .active1,#mermaid-1796537091404 .active2,#mermaid-1796537091404 .active3{fill:#bfc7ff;stroke:#534fbc}#mermaid-1796537091404 .activeText0,#mermaid-1796537091404 .activeText1,#mermaid-1796537091404 .activeText2,#mermaid-1796537091404 .activeText3{fill:#000!important}#mermaid-1796537091404 .done0,#mermaid-1796537091404 .done1,#mermaid-1796537091404 .done2,#mermaid-1796537091404 .done3{stroke:grey;fill:#d3d3d3;stroke-width:2}#mermaid-1796537091404 .doneText0,#mermaid-1796537091404 .doneText1,#mermaid-1796537091404 .doneText2,#mermaid-1796537091404 .doneText3{fill:#000!important}#mermaid-1796537091404 .crit0,#mermaid-1796537091404 .crit1,#mermaid-1796537091404 .crit2,#mermaid-1796537091404 .crit3{stroke:#f88;fill:red;stroke-width:2}#mermaid-1796537091404 .activeCrit0,#mermaid-1796537091404 .activeCrit1,#mermaid-1796537091404 .activeCrit2,#mermaid-1796537091404 .activeCrit3{stroke:#f88;fill:#bfc7ff;stroke-width:2}#mermaid-1796537091404 .doneCrit0,#mermaid-1796537091404 .doneCrit1,#mermaid-1796537091404 .doneCrit2,#mermaid-1796537091404 .doneCrit3{stroke:#f88;fill:#d3d3d3;stroke-width:2;cursor:pointer;shape-rendering:crispEdges}#mermaid-1796537091404 .activeCritText0,#mermaid-1796537091404 .activeCritText1,#mermaid-1796537091404 .activeCritText2,#mermaid-1796537091404 .activeCritText3,#mermaid-1796537091404 .doneCritText0,#mermaid-1796537091404 .doneCritText1,#mermaid-1796537091404 .doneCritText2,#mermaid-1796537091404 .doneCritText3{fill:#000!important}#mermaid-1796537091404 .titleText{text-anchor:middle;font-size:18px;fill:#000}#mermaid-1796537091404 g.classGroup text{fill:#9370db;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:10px}#mermaid-1796537091404 g.classGroup rect{fill:#ececff;stroke:#9370db}#mermaid-1796537091404 g.classGroup line{stroke:#9370db;stroke-width:1}#mermaid-1796537091404 .classLabel .box{stroke:none;stroke-width:0;fill:#ececff;opacity:.5}#mermaid-1796537091404 .classLabel .label{fill:#9370db;font-size:10px}#mermaid-1796537091404 .relation{stroke:#9370db;stroke-width:1;fill:none}#mermaid-1796537091404 #compositionEnd,#mermaid-1796537091404 #compositionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796537091404 #aggregationEnd,#mermaid-1796537091404 #aggregationStart{fill:#ececff;stroke:#9370db;stroke-width:1}#mermaid-1796537091404 #dependencyEnd,#mermaid-1796537091404 #dependencyStart,#mermaid-1796537091404 #extensionEnd,#mermaid-1796537091404 #extensionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796537091404 .branch-label,#mermaid-1796537091404 .commit-id,#mermaid-1796537091404 .commit-msg{fill:#d3d3d3;color:#d3d3d3}</style><style>#mermaid-1796537091404 {
     color: rgb(0, 0, 0);
     font: normal normal 400 normal 16px / normal "Times New Roman";
   }</style><g></g><g><line id="actor0" x1="75" y1="5" x2="75" y2="220" class="actor-line" stroke-width="0.5px" stroke="#999"></line><rect x="0" y="0" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="75" y="32.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="75" dy="0">John</tspan></text></g><g><line id="actor1" x1="275" y1="5" x2="275" y2="220" class="actor-line" stroke-width="0.5px" stroke="#999"></line><rect x="200" y="0" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="275" y="32.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="275" dy="0">Alice</tspan></text></g><defs><marker id="arrowhead" refX="5" refY="2" markerWidth="6" markerHeight="4" orient="auto"><path d="M 0,0 V 4 L6,2 Z"></path></marker></defs><defs><marker id="crosshead" markerWidth="15" markerHeight="8" orient="auto" refX="16" refY="4"><path fill="black" stroke="#000000" stroke-width="1px" d="M 9,2 V 6 L16,4 Z" style="stroke-dasharray: 0, 0;"></path><path fill="none" stroke="#000000" stroke-width="1px" d="M 0,1 L 6,7 M 6,1 L 0,7" style="stroke-dasharray: 0, 0;"></path></marker></defs><g><text x="175" y="93" class="messageText" style="text-anchor: middle;">Hello John, how are you?</text><line x1="275" y1="100" x2="75" y2="100" class="messageLine0" stroke-width="2" stroke="black" marker-end="url(#arrowhead)" style="fill: none;"></line></g><g><text x="175" y="128" class="messageText" style="text-anchor: middle;">Great!</text><line x1="75" y1="135" x2="275" y2="135" class="messageLine1" stroke-width="2" stroke="black" marker-end="url(#arrowhead)" style="stroke-dasharray: 3, 3; fill: none;"></line></g><g><rect x="0" y="155" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="75" y="187.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="75" dy="0">John</tspan></text></g><g><rect x="200" y="155" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="275" y="187.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="275" dy="0">Alice</tspan></text></g></svg>
@@ -703,15 +861,4 @@ This line is only separated by a single newline, so it’s a separate line in th
   <li>BaseURL :</li>
   <li>Archived :</li>
   <li>Contributors :</li>
-</ul>]]></content><author><name></name></author><category term="sample-posts" /><category term="external-services" /><summary type="html"><![CDATA[a quick run down on accessing github metadata.]]></summary></entry><entry><title type="html">a post with twitter</title><link href="https://sarkarsrijon.github.io/blog/2020/twitter/" rel="alternate" type="text/html" title="a post with twitter" /><published>2020-09-28T15:12:00+00:00</published><updated>2020-09-28T15:12:00+00:00</updated><id>https://sarkarsrijon.github.io/blog/2020/twitter</id><content type="html" xml:base="https://sarkarsrijon.github.io/blog/2020/twitter/"><![CDATA[<p>A sample blog page that demonstrates the inclusion of Tweets/Timelines/etc.</p>
-
-<h1 id="tweet">Tweet</h1>
-<p>An example of displaying a tweet:</p>
-<div class="jekyll-twitter-plugin"><p>There was a 'Moved Permanently' error fetching URL: 'https://twitter.com/rubygems/status/518821243320287232'</p></div>
-
-<h1 id="timeline">Timeline</h1>
-<p>An example of pulling from a timeline:</p>
-<div class="jekyll-twitter-plugin"><p>There was a 'Moved Permanently' error fetching URL: 'https://twitter.com/jekyllrb'</p></div>
-
-<h1 id="additional-details">Additional Details</h1>
-<p>For more details on using the plugin visit: <a href="https://github.com/rob-murray/jekyll-twitter-plugin">jekyll-twitter-plugin</a></p>]]></content><author><name></name></author><category term="sample-posts" /><category term="external-services" /><category term="formatting" /><summary type="html"><![CDATA[an example of a blog post with twitter]]></summary></entry></feed>
+</ul>]]></content><author><name></name></author><category term="sample-posts" /><category term="external-services" /><summary type="html"><![CDATA[a quick run down on accessing github metadata.]]></summary></entry></feed>

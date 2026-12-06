@@ -3,8 +3,6 @@ layout: post
 title: Compute Follows Power
 date: 2026-11-30 12:00:00-0000
 description: AI is moving to wherever electricity and cooling arrive fastest
-tags: investing-thesis
-categories: sample-posts
 related_posts: false
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: The Physics Middle Path Between Next-Token Models and World Models
-date: 2026-12-06 12:05:00-0000
+date: 2026-11-30 12:05:00-0000
 description: Simulators that build in known physics and learn only what's missing
 tags: investing-thesis
 categories: sample-posts

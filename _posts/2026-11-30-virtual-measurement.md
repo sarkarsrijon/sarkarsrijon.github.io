@@ -3,6 +3,8 @@ layout: post
 title: Virtual Measurement, or Seeing What Is Hard to See
 date: 2026-11-30 12:10:00-0000
 description: Cheap signals, read by AI, are starting to stand in for expensive measurements
+tags: investing-thesis
+categories: sample-posts
 related_posts: false
 ---
 

@@ -19,4 +19,4 @@ Originally from Kolkata, India, I'm graduating from Emory University in spring 2
 
 Previously, I competed in math olympiads in India, and [this](https://srijonsarkar.wordpress.com) is my old blog about them. I took a gap year before undergrad and traveled to explore my interests. I'm grateful to be part of [various communities](https://sarkarsrijon.github.io/projects/) since then.
 
-Lastly, I'm fond of gymming, writing, Beli (the app!), trail hikes, cinema, and applied philosophy. I'm also pretty eager about businesses & ventures, hence my theses on [them](https://sarkarsrijon.github.io/writing/).
+Lastly, I'm fond of gymming, writing, Beli (the app!), trail hikes, cinema, and applied philosophy. I'm also pretty eager about businesses & ventures, hence my theses on [them](https://sarkarsrijon.github.io/writing/). Please feel free to reach out; I'm also interested in cool opportunities!

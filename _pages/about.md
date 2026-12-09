@@ -16,8 +16,8 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-Originally from Kolkata, India, I started at Emory University in the fall of 2023. I'm majoring in applied math & statistics with a focus on numerical analysis and optimization. I also work on protein design and AI in medicine for non-invasive treatments.
+Originally from Kolkata, India, I started at Emory University in the fall of 2023. I've spent most of my time engineering, whether in proteins, mechanics, or numerics. I want to use modern computing to advance human flourishing, whether through AI for less invasive treatments or machines for physical labor.
 
-Previously, I did math olympiads in India, and [this](https://srijonsarkar.wordpress.com) was my old blog about them. I took a gap year before undergrad and traveled to explore my interests. I'm grateful to be a part of [various communities](https://sarkarsrijon.github.io/projects/) since then. I'm also pretty eager about startups & ventures, and thus, my interest in [them](https://sarkarsrijon.github.io/writing/). 
+Previously, I competed in math olympiads in India, and [this](https://srijonsarkar.wordpress.com) is my old blog about them. I took a gap year before undergrad and traveled to explore my interests. I'm grateful to be part of [various communities](https://sarkarsrijon.github.io/projects/) since then. I'm also pretty eager about businesses & ventures, hence my theses on [them](https://sarkarsrijon.github.io/writing/).
 
-Lastly, I very much appreciate gymming, constrained writing, climbing trees, sugar feasting (beli logging!), trail hikes, and biographical pieces.
+Lastly, I'm fond of gymming, constrained writing, climbing trees, sugar feasting (beli logging!), trail hikes, and pieces on biography, applied philosophy, theory of work, and urbanism.
